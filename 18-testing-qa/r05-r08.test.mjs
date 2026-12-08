@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createLifecycle } from '../04-engines/application/lifecycle.mjs';
+import { grade } from '../10-game-development/educational/assessment.mjs';
+const q = [{id:'q1', options:['a','b'], answer:'a'}, {id:'q2', options:['a','b'], answer:'b'}];
+test('initial lifecycle', () => assert.deepEqual(createLifecycle().snapshot(), {state:'idle',generation:0}));
+test('reject parallel start', () => { const x=createLifecycle(); x.start(); assert.throws(()=>x.start()); });
+test('completion and duplicate completion', () => { const x=createLifecycle(), id=x.start().generation; assert.equal(x.finish(id,'succeeded'),true); assert.equal(x.finish(id,'failed'),false); });
+test('stale job cannot overwrite new job', () => { const x=createLifecycle(), a=x.start().generation; x.finish(a,'cancelled'); const b=x.start().generation; assert.equal(x.finish(a,'succeeded'),false); assert.equal(x.finish(b,'failed'),true); });
+test('invalid terminal', () => { const x=createLifecycle(); assert.throws(()=>x.finish(0,'idle')); });
+test('partial assessment', () => assert.deepEqual(grade(q,new Map([['q1','a']])),{total:2,answered:1,correct:1,incorrect:0,unanswered:1,percent:50}));
+test('incorrect is distinct from unanswered', () => assert.equal(grade(q,new Map([['q1','b']])).incorrect,1));
+test('empty assessment has no score', () => assert.equal(grade([],new Map()).percent,null));
+test('duplicate IDs rejected', () => assert.throws(()=>grade([q[0],q[0]],new Map())));
+test('unknown IDs rejected', () => assert.throws(()=>grade(q,new Map([['x','a']]))));
+test('invalid response rejected', () => assert.throws(()=>grade(q,new Map([['q1','c']]))));
+test('invalid answer key rejected', () => assert.throws(()=>grade([{...q[0],answer:'c'}],new Map())));
