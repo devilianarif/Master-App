@@ -1,0 +1,10 @@
+{
+  "repositories": [
+    {
+      "name": "example-app",
+      "localPath": "example-app",
+      "remote": "https://github.com/example/example-app.git",
+      "observedDefaultBranch": "main"
+    }
+  ]
+}

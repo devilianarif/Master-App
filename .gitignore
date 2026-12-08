@@ -1,0 +1,21 @@
+# Actual workspace inventory and user data
+01-registry/repositories.json
+01-registry/*.local.json
+09-data-center/**/*.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+credentials/
+private/
+local/
+workspace/
+node_modules/
+__pycache__/
+*.pyc
+*.class
+bin/
+obj/
+dist/

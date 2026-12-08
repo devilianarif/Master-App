@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+([-+].*)?$"
+    },
+    "scope": {
+      "enum": [
+        "universal",
+        "engine",
+        "feature",
+        "app-local"
+      ]
+    },
+    "technology": {
+      "type": "string"
+    },
+    "entrypoint": {
+      "type": "string"
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sourceCommit": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "REVIEW",
+        "ACC",
+        "HOLD",
+        "DEPRECATED"
+      ]
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "scope",
+    "technology",
+    "entrypoint",
+    "dependencies",
+    "sourceCommit",
+    "status",
+    "tests"
+  ],
+  "additionalProperties": false
+}

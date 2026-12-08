@@ -1,0 +1,2 @@
+# Reference lab
+Original DRAFT reference utilities, not production-certified. Serve from repository root using a local static server on a free port; open /03-code-library/html/progress-demo.html. Run python -m unittest discover -s 18-testing-qa -v and node 18-testing-qa/progress.test.mjs. Java self-test is in Progress.java. C# requires compatible compiler; PowerShell and browser visual QA pending. Review target-specific behavior before adopting.

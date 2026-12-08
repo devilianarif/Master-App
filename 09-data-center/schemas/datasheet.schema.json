@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "provider": {
+      "enum": [
+        "google-sheets",
+        "excel",
+        "csv",
+        "json",
+        "sql",
+        "firebase",
+        "other"
+      ]
+    },
+    "referenceAlias": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "fields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "type"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "access": {
+      "enum": [
+        "read-only",
+        "read-write-approved"
+      ]
+    },
+    "classification": {
+      "enum": [
+        "public",
+        "internal",
+        "private",
+        "restricted"
+      ]
+    },
+    "syncMode": {
+      "enum": [
+        "manual",
+        "read-only",
+        "approved-write"
+      ]
+    },
+    "owner": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "projectId",
+    "provider",
+    "referenceAlias",
+    "schemaVersion",
+    "fields",
+    "access",
+    "classification",
+    "syncMode"
+  ],
+  "additionalProperties": false
+}

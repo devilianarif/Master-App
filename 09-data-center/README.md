@@ -1,0 +1,2 @@
+# Data Center — REVIEW
+Register aliases, field schema, owner, access scope, synchronization and conflict policy. Separate source of truth from cache and exports. Google Sheets, Excel, CSV, JSON, SQL and Firebase are proposed adapter families. Keep credentials external. Default read-only; writes require explicit approval, validation, duplicate checks, revision guard and recovery. No live datasets included.
