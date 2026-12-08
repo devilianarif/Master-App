@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example",
+    "version": "1.0.0",
+    "scope": "universal",
+    "technology": "javascript",
+    "entrypoint": "example.mjs",
+    "dependencies": [],
+    "sourceCommit": "0000000000000000000000000000000000000000",
+    "status": "REVIEW",
+    "tests": []
+  }
+]

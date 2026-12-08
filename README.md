@@ -1,4 +1,4 @@
-# Master App — R27 reference baseline
+# Master App — R31 reference baseline
 
 Universal development ecosystem for applications, games, code, design, data, AI, automation and backup.
 
@@ -8,6 +8,7 @@ Status: REVIEW. No production release or migration. Existing project decisions r
 - [Source inventory](21-documentation/R03-R04-INVENTORY.md)
 - [Engine and game references](21-documentation/R05-R08-REFERENCE.md)
 - [R09–R24 reference status](21-documentation/R09-R24-STATUS.md)
+- [Integrated managers](21-documentation/R28-R31-MANAGERS.md)
 - [Local dashboard](20-master-dashboard/index.html)
 - [Backup Center](24-backup/README.md)
 - [Workspace and Repository Manager](21-documentation/R26-R27-WORKSPACE.md)

@@ -11,4 +11,6 @@ try {
   if ($LASTEXITCODE -ne 0) { throw 'Reference QA failed' }
   node 18-testing-qa/r09-r24.test.mjs
   if ($LASTEXITCODE -ne 0) { throw 'Governance QA failed' }
+  node 18-testing-qa/r28-r31.test.mjs
+  if ($LASTEXITCODE -ne 0) { throw 'Managers QA failed' }
 } finally { Pop-Location }

@@ -1,0 +1,22 @@
+{
+  "id": "example",
+  "projectId": "example",
+  "provider": "json",
+  "referenceAlias": "example",
+  "schemaVersion": "1",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "score",
+      "type": "integer",
+      "required": true
+    }
+  ],
+  "classification": "public",
+  "access": "read-only",
+  "syncMode": "manual"
+}

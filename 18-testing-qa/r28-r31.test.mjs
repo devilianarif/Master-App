@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {modulePlan} from '../06-components/module-manager.mjs';
+import {inspectDatasheet} from '../09-data-center/datasheet-manager.mjs';
+function runChecks(assert) {
+ const checks=[];
+ const t=(n,f)=>{f();checks.push(n);};const throws=f=>{let caught=false;try{f()}catch{caught=true}assert(caught);};
+ const b={id:"base",version:"1.0.0",scope:"universal",technology:"js",entrypoint:"a.mjs",sourceCommit:"a".repeat(40),status:"ACC",dependencies:[],tests:["fixture"]};
+ const a={...b,id:"ui",dependencies:[{id:"base",version:"1.0.0"}]}, req=[{id:"ui",version:"1.0.0"}];
+ t("dependency pin",()=>assert(modulePlan([a,b],req).order.map(x=>x.id).join(",")==="base,ui"));
+ t("no auto apply",()=>assert(modulePlan([a,b],req).applied===false));
+ t("hold",()=>assert(modulePlan([a,{...b,status:"HOLD"}],req).state==="blocked"));
+ t("local scope",()=>assert(modulePlan([{...a,scope:"app-local"},b],req).blockers[0].reason==="APP_LOCAL"));
+ t("missing pin",()=>throws(()=>modulePlan([a],req)));
+ t("duplicate module",()=>throws(()=>modulePlan([a,b,b],req)));
+ t("cycle",()=>throws(()=>modulePlan([a,{...b,dependencies:req}],req)));
+ t("version conflict",()=>throws(()=>modulePlan([a,b,{...b,version:"2.0.0"}],[...req,{id:"base",version:"2.0.0"}])));
+ t("range rejected",()=>throws(()=>modulePlan([a,b],[{id:"ui",version:"^1.0.0"}])));
+ t("invalid provenance",()=>throws(()=>modulePlan([{...b,sourceCommit:"unknown"}],[b])));
+ const s={id:"sheet",projectId:"p",referenceAlias:"demo",schemaVersion:"1",provider:"json",classification:"private",access:"read-only",syncMode:"manual",fields:[{name:"id",type:"string",required:true},{name:"score",type:"integer",required:true}]};
+ t("valid row",()=>assert(inspectDatasheet(s,[{id:"a",score:4}],"id").invalidRows===0));
+ t("duplicates",()=>assert(inspectDatasheet(s,[{id:"a",score:1},{id:"a",score:2}],"id").issues[0].code==="DUPLICATE_KEY"));
+ t("no value leakage",()=>assert(!JSON.stringify(inspectDatasheet(s,[{id:"private-abc",score:"secret-data"}],"id")).includes("secret-data")));
+ t("type",()=>assert(inspectDatasheet(s,[{id:"a",score:1.5}],"id").issues[0].code==="TYPE"));
+ t("required",()=>assert(inspectDatasheet(s,[{id:"a"}],"id").issues[0].code==="REQUIRED"));
+ t("key",()=>assert(inspectDatasheet(s,[{id:"",score:0}],"id").issues[0].code==="INVALID_KEY"));
+ t("bad row",()=>assert(inspectDatasheet(s,[null],"id").invalidRows===1));
+ t("schema duplication",()=>throws(()=>inspectDatasheet({...s,fields:[...s.fields,s.fields[0]]},[],"id")));
+ t("no writes",()=>assert(inspectDatasheet(s,[],"id").writePerformed===false));
+ t("bounded report",()=>{const r=inspectDatasheet(s,Array.from({length:1100},()=>null),"id");assert(r.issues.length===1000&&r.issueCount===1100&&r.truncated);});
+ return checks;
+}
+console.log(runChecks(x=>assert.ok(x)).length+' checks PASS');
