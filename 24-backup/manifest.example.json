@@ -1,0 +1,11 @@
+{
+  "id": "example-app",
+  "kind": "application",
+  "version": "0.0.1",
+  "createdAt": "2026-01-01T00:00:00Z",
+  "classification": "private",
+  "state": "DRAFT",
+  "files": [],
+  "restoreInstructions": "Verify every file digest before restoring into a new folder.",
+  "sourceHasOwnGit": false
+}

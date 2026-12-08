@@ -19,3 +19,6 @@ __pycache__/
 bin/
 obj/
 dist/
+
+# Backup staging; raw payloads are not committed by default.
+24-backup/local/

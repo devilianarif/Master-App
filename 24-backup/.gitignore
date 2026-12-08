@@ -1,0 +1,8 @@
+/local/
+/application/
+/game/
+/tool/
+/prototype/
+/script/
+/document/
+# Keep all payloads ignored until private visibility and explicit review.

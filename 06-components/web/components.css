@@ -1,0 +1,7 @@
+.master-ui .m-card { border:1px solid var(--m-border); border-radius:var(--m-radius); padding:var(--m-space); }
+.master-ui .m-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:var(--m-space); }
+.master-ui .m-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:var(--m-space); }
+.master-ui .m-scroll { overflow:auto; }
+.master-ui dialog { max-width:min(90vw,38rem); max-height:85vh; overflow:auto; border:1px solid var(--m-border); border-radius:var(--m-radius); color:var(--m-fg); background:var(--m-bg); }
+.master-ui input[type=range], .master-ui progress { width:100%; }
+.master-ui .m-muted { color:var(--m-muted); }

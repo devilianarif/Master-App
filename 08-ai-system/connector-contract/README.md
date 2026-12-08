@@ -1,0 +1,2 @@
+# Transport contract — REVIEW
+Plan jobs through explicitly enabled capabilities; transport adapters remain independent. Correlate jobId, projectId and capability, validate output type and schema, reject stale/cross-project responses. A planned request is not an accepted or completed job. No automatic provider calls, auth bypass, connector update or live engine compatibility claim. Existing production contracts remain authoritative.

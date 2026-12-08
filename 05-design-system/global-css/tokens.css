@@ -1,0 +1,8 @@
+/* REVIEW: scoped, optional neutral tokens. No existing theme replacement. */
+.master-ui { color-scheme: light dark; --m-bg: Canvas; --m-fg: CanvasText; --m-border: color-mix(in srgb, CanvasText 22%, Canvas); --m-muted: color-mix(in srgb, CanvasText 72%, Canvas); --m-space: .75rem; --m-radius: .5rem; color:var(--m-fg); background:var(--m-bg); font: 15px/1.5 system-ui,sans-serif; }
+.master-ui *, .master-ui *::before, .master-ui *::after { box-sizing:border-box; }
+.master-ui :focus-visible { outline:2px solid Highlight; outline-offset:3px; }
+.master-ui button, .master-ui input, .master-ui select { font:inherit; }
+.master-ui button { cursor:pointer; }
+.master-ui button:disabled { cursor:not-allowed; }
+@media (prefers-reduced-motion:reduce) { .master-ui *, .master-ui *::before, .master-ui *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } }

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "foundation",
+    "requires": []
+  },
+  {
+    "id": "workspace",
+    "requires": [
+      "foundation"
+    ]
+  },
+  {
+    "id": "asset-manager",
+    "requires": [
+      "workspace"
+    ]
+  },
+  {
+    "id": "ai-adapter",
+    "requires": [
+      "foundation"
+    ]
+  },
+  {
+    "id": "backup",
+    "requires": [
+      "foundation"
+    ]
+  }
+]
