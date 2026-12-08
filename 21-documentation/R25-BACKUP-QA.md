@@ -1,0 +1,2 @@
+# R25 — Local Backup reference
+9 isolated Python fixture tests passed locally: roundtrip, rolling, exclusions, no overwrite, bad identity, overlap, previous archive preservation, traversal rejection and lock. Expected tested Git blobs: backup_local.py e9b654f139eaad44ce91f12c52b44f4889c8389f; test_backup_local.py e48a4f3873d2e2dad511d019cd1d6711446d08d7. Verify actual remote blobs before claiming identical code. No actual private backup data transferred. Full integration, Windows QA and production remain REVIEW.
