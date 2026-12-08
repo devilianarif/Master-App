@@ -1,0 +1,20 @@
+# Checkpoint and incremental patch workflow — approved operating principle
+
+Scope: all project families (Unity/game, web, desktop, scripts, connectors and AI engines). This is a workflow reference, not a production release, framework conversion, or automatic migration. Existing ACC/LOCK/HOLD and governance remain authoritative.
+
+## Context and checkpoint
+- At each substantive update, record project identifier, source/baseline version and hash if available, discussion and decisions, ACC/HOLD, reasons, changed files, results/evidence, open risks, rollback and next action. Update one canonical project context; retain relevant history without repeating it.
+- Keep actual project context and private inventories in an authorized private workspace; this public repository contains only generic templates, sanitized patterns and eligible reusable references.
+- Distinguish proposed, approved design, implemented, tested and released states. Never represent a discussion or static audit as runtime verification.
+- Register reusable knowledge by scope (universal, stack-specific, project-specific); review provenance, license, security, compatibility and regression before promoting source into the code library. Reuse selectively via pinned references; never force adoption.
+
+## Incremental code and configuration
+Preserve existing valid APIs, names, serialized fields, formulas, paths, asset references and behavior. Prefer the smallest understandable change; expose tunable values via native configuration (e.g. Unity Inspector bool/enum/int/float, optional asset references), with safe defaults and bounds. Keep experimental options separate from approved defaults. Coordinate terminal states and independent pause owners; guard duplicate actions and missing optional resources.
+
+## ZIP patch workflow
+For projects without connector access, keep the original archive local or in an authorized private workspace. Use a separate work copy. If the source changes, obtain the latest archive and compare before applying patches. A patch contains only additions/modified files and a manifest with relative paths, baseline and output hashes, scope, instructions and rollback. Preserve Unity .meta/GUID, serialized references and existing repository .git. Do not include credentials, nested .git, caches or unrelated private material. Verify conflicts before any overwrite; stop on mismatched baseline. Keep one active verified rolling local backup outside the project tree, retain last good backup until new backup is verified. Test on the actual target runtime; inspect Git diff before authorized commit/push. No force-push or unapproved deletion.
+
+## Storage policy
+Follow [Governance](../00-governance/POLICY.md) and [Backup Center](../24-backup/README.md). Raw project archives, private checkpoints and third-party source stay out of the public repository. Remote backup requires appropriate private storage, rights review, secret scan, exact scope approval and restore validation. Do not treat chat attachment availability as a durable backup.
+
+Master changes remain main-only; no project migration or production release is authorized by this document.
