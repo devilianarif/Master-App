@@ -5,4 +5,4 @@
 /prototype/
 /script/
 /document/
-# Keep all payloads ignored until private visibility and explicit review.
+# Local raw staging and private categories stay ignored. Public snapshots are allowed only under public-archives/ after explicit approval and exact-content review.
