@@ -37,3 +37,6 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Repair and run E38 tests; create and verify the actual local backup; run local preflight/integration/Extension QA; verify the live version matrix; append the next ledger entry and private project checkpoint. Preserve main-only, port 8164, existing ACC/HOLD/LOCK, and Nexora Core/Connector lock.
 
 **Detailed implementation record:** stored in the authorized private project checkpoint; do not copy private source or local data into this public ledger.
+
+
+**Private checkpoint cross-reference (2026-12-12):** The detailed CDS record for this entry is \`CTX-CDS-20261212-MASTER-001\`, committed to the authorized private CDS repository on \`main\` as \`e47dc5948b9e779830ee8d1a1b77d44fb93e1117\`. The public ledger intentionally contains no private source or runtime data.
