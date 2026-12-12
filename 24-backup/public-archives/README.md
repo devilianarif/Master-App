@@ -7,7 +7,7 @@ Master-App is public. Do not put private/restricted data, credentials, tokens, p
 ## Per-project structure
 
 - <kind>/<project-id>/README.md
-- <kind>/<project-id>/latest.json — pointer only, not the backup itself.
+- <kind>/<project-id>/latest.json — pointer only, not the backup itself; see latest.example.json.
 - <kind>/<project-id>/snapshots/<UTC timestamp>-<source commit>/manifest.json
 - source/, assets/, qa/, restore.md under each immutable snapshot.
 
