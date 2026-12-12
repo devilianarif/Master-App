@@ -39,7 +39,13 @@ Do not create a new repository for these assets while the existing Master-App li
 - Usage notes, integration instructions and rollback/removal notes.
 - For visual assets: original source, hash, dimensions, font license or asset license, and attribution.
 
-If provenance or license is unknown, mark it UNSPECIFIED / NO LICENSE GRANT. A source repository with no license is not automatically open source. Master-App is a PUBLIC repository: keep only sanitized generic references and skills here. Public visibility is not a license grant. Never copy private/proprietary project code, private data or user assets into this repository. Keep those in their authorized private source repositories or private Drive storage. The owner may authorize reuse across their own projects only after source ownership and third-party notices are checked; do not grant third-party redistribution.
+If provenance or license is unknown, mark it UNSPECIFIED / NO LICENSE GRANT. A source repository with no license is not automatically open source. Master-App is PUBLIC. In addition to generic references, it may host a project archive only when the user explicitly approves public visibility and the exact contents are reviewed for ownership, license, third-party notices, secrets and restricted data. Public archive approval does not authorize private transcripts, credentials, personal data or third-party assets. The user's public-reuse permission applies only to user-owned, rights-cleared materials in that reviewed snapshot. Keep private/restricted assets in the owner-only Drive library or authorized private source repository.
+
+## Project backup archive vs reusable library
+
+A full application/game/novel snapshot is stored in 24-backup/public-archives/<kind>/<project-id>/ only after public approval and exact-content review. The original project repository remains canonical when one exists. Apps without their own repository may use an immutable Master-App snapshot plus a latest.json pointer. Large files that exceed normal Git storage constraints should use the private Drive library or an approved LFS/object store and keep a hash/link in the manifest. Spreadsheet cells store indexes and pointers, not code or binary payloads. Preserve each snapshot; mark unused projects ARCHIVED/DEPRECATED before any deletion. No auto-delete; deletion requires explicit approval and a verified recovery copy.
+
+The archive keeps the full project structure for recovery/recompile. The reusable library stores only the smallest independent reusable units, with separate provenance and QA. A project archive does not automatically promote its contents into the reusable library.
 
 ## Promotion gates
 
