@@ -39,7 +39,7 @@ Do not create a new repository for these assets while the existing Master-App li
 - Usage notes, integration instructions and rollback/removal notes.
 - For visual assets: original source, hash, dimensions, font license or asset license, and attribution.
 
-If provenance or license is unknown, mark it UNSPECIFIED / INTERNAL ONLY; do not redistribute or publish it. A source repository with no license is not automatically open source.
+If provenance or license is unknown, mark it UNSPECIFIED / NO LICENSE GRANT. A source repository with no license is not automatically open source. Master-App is a PUBLIC repository: keep only sanitized generic references and skills here. Public visibility is not a license grant. Never copy private/proprietary project code, private data or user assets into this repository. Keep those in their authorized private source repositories or private Drive storage. The owner may authorize reuse across their own projects only after source ownership and third-party notices are checked; do not grant third-party redistribution.
 
 ## Promotion gates
 
@@ -106,7 +106,7 @@ These are existing Master-App reference files, not production-approved universal
 - 06-components/web/components.css — scoped web component styles.
 - 06-components/web/component-lab.html — reference demo.
 
-The Master-App repository does not currently declare a repository-wide license. Treat these files as internal-only unless a future explicit license decision is recorded.
+The Master-App repository is public and does not currently declare a repository-wide license. These generic reference files are visible publicly but have no explicit license grant; do not present them as open source or redistribute them. Do not add private project code here. Owner-authorized reuse across the user's own projects still requires provenance and destination review.
 
 ## Pilot boundary
 
