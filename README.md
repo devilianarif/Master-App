@@ -5,6 +5,7 @@ Universal development ecosystem for applications, games, code, design, data, AI,
 Status: REVIEW. No production release or migration. Existing project decisions remain authoritative. Shared modules are optional and version-pinned. This public scaffold excludes private project inventories, proprietary source, live datasets and credentials.
 
 - [Governance](00-governance/POLICY.md) and [architecture](21-documentation/ARCHITECTURE.md)
+- [Master Context Ledger](21-documentation/MASTER-CONTEXT-LEDGER.md) and [Checkpoint Protocol](21-documentation/MASTER-CONTEXT-AND-CHECKPOINT-PROTOCOL.md)
 - [Source inventory](21-documentation/R03-R04-INVENTORY.md)
 - [Engine and game references](21-documentation/R05-R08-REFERENCE.md)
 - [R09–R24 reference status](21-documentation/R09-R24-STATUS.md)
