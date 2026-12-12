@@ -172,3 +172,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - New visual deliverables must be wireframe/layouts or SVG/PNG authored with Python. Preserve editable source, provenance, dimensions, rights and QA; distinguish wireframe from production asset.
 - Applies to Master-App, Master Game, Master Light Novel and all current/future projects. Preserve ACC/HOLD/LOCK, canon, approved source assets and project-specific contracts.
 - Canonical policy: `00-governance/VISUAL-ASSET-PRODUCTION-POLICY.md`; checkpoint `CTX-MASTER-20261212-VISUAL-ASSET-NO-GEN-001`.
+
+
+## 2026-12-12 — CDS Dashboard/Data wireframe review
+
+- User-selected layout: Dashboard without visible Backup/Recovery controls; Desktop Data uses a table with a selected-content detail panel below; Panel remains responsive and compact.
+- Python-authored wireframe SVG/PNG files saved privately in the user's Drive folder. These are review artifacts only; no CDS source, live Sheet or production data changed. Count 3,638 and screenshot rows remain provisional pending live refresh.
+- CDS checkpoint: CTX-CDS-20261212-R96-DASHBOARD-DATA-WIREFRAME-001. Design is not ACC implementation. The hard no-GPT-ImageGen policy is separately recorded in `00-governance/VISUAL-ASSET-PRODUCTION-POLICY.md`.
