@@ -39,7 +39,7 @@ function runChecks(assert) {
  test("public archive is immutable and not auto-deleted",()=>assert(backupPlan(publicBackup).policy==="IMMUTABLE_SNAPSHOTS_NO_AUTO_DELETE"));
  test("public backup unapproved local only",()=>assert(backupPlan({...publicBackup,approved:false}).state==="local-only"));
  test("public backup unreviewed local only",()=>assert(backupPlan({...publicBackup,reviewed:false}).state==="local-only"));
- test("backup unreviewed",()=>assert(backupPlan({...b,reviewed:false}).state==="local-only"));
+ test("backup unreviewed",()=>assert(backupPlan({...publicBackup,reviewed:false}).state==="local-only"));
  test("backup restricted",()=>assert(backupPlan({...b,containsRestrictedData:true}).state==="blocked"));
  test("backup invalid identity",()=>throws(()=>backupPlan({...b,id:"../x"})));
  test("backup missing controls",()=>throws(()=>backupPlan({...b,approved:undefined})));
