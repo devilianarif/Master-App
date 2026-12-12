@@ -208,3 +208,13 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ### CDS R96 local browser recheck correction — 2026-12-12 12:34 WIB
 - Both connected browser tab titles now display 1.1.14, but Desktop and Panel Data pages still show the previous UI; R96 table/detail markers are absent. Version labels are not evidence that the new source module has loaded.
 - Local pull/rebuild/reload, live Google Sheet read and Desktop/Panel browser QA remain PENDING. See the latest correction in the CDS checkpoint: https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-DASHBOARD-DATA-APPLIED-003.md
+
+
+## 2026-12-12 — CDS R96 Home recovery toolbar cleanup
+
+- User supplied a screenshot showing Backup project JSON, Pulihkan checkpoint, Backup portabel, Impor backup, Gabungkan Library lama, Backup Master-App and Verifikasi Backup still visible on Home; user clarified these controls must not appear there.
+- Root cause: the shared recovery host selected the Home header when `page4==='Home'`, so E21/E32/E37/E38 actions were appended into the Dashboard. The earlier R96 CSS hide rule also lost to a more-specific Desktop `display:contents!important` layout selector.
+- Corrected the R96 transform on CDS private repository `main`: recovery toolbar host is Studio-only; a higher-specificity Home CSS guard remains as defense-in-depth. Home retains project navigation/creation and Dashboard content. Backup, recovery, portable import/export, shared Library merge and Master-App verification implementations are preserved in Studio/Recovery; no data or handlers deleted.
+- Added regression assertions for Home exclusion and Studio retention. The test file is updated but has not yet been executed with the user's local Node/npm runtime; do not claim PASS.
+- Latest private CDS checkpoint: [CTX-CDS-20261212-R96-HOME-RECOVERY-CLEANUP-004](https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-HOME-RECOVERY-CLEANUP-004.md). Source commit `e4d9ce0d8c091d3fed348158f3455888d274b85a`; regression test commit `1afd67517cca7bd744a7c39d95808aaaed1766e3`; checkpoint commit `5a9d1f80f0c9bd1c4267964ce20e62ee9e774cb8`; README pointer commit `bf64bdf8cd8961e7f6eda198a81d3b72fdd429c0`.
+- Local localhost:8164 runtime has not pulled/rebuilt this latest main source. Next: run preflight and compile-only integration, rebuild/restart safely, verify Home in Desktop and Panel, then verify Studio/Recovery actions remain reachable. Preserve main-only, port 8164, all ACC/HOLD/LOCK and user data.
