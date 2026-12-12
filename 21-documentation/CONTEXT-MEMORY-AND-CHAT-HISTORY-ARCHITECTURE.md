@@ -1,6 +1,6 @@
 # Context, Memory and Conversation-History Architecture — REVIEW
 
-Status: REVIEW / implementation design. This document clarifies the existing Master-App checkpoint and memory rules. It does not replace ACC/LOCK standards, authorize a schema migration, or approve any production change. No new spreadsheet tabs or columns are required.
+Status: ACC / universal architecture; Master-App pilot authorized 2026-12-12. This document clarifies the existing Master-App checkpoint and memory rules. It does not replace project ACC/LOCK standards or authorize bulk migration. The approved pilot is limited to Master-App, its existing schema, documentation and reusable-library governance.
 
 ## 1. Purpose
 
@@ -167,6 +167,18 @@ An ACC decision does not mean implementation, QA, capture or backup is complete.
 8. Update the Master-App index with a concise cross-project pointer; do not duplicate project-specific detail.
 9. On the next chat, resume from the active card and latest checkpoint rather than reloading the entire history.
 
-## 11. Rollout gate
+## 11. Reusable asset library
 
-This is a proposed operational architecture. Existing Master-App, Master Game and Master Light Novel ACC rules remain in force. Do not compact existing long memory cells, move rows, add columns/tabs, delete archive records, change retention, or migrate old records until the user explicitly approves a scoped pilot and the current source has been backed up and read back.
+Reusable code, CSS, design tokens, themes, components, utilities, prompts, workflows, automation and agent skills are stored separately from application production code in the existing Master-App library structure. See [Reusable Asset and Skill Library Governance](REUSABLE-ASSET-AND-SKILL-LIBRARY-GOVERNANCE.md).
+
+- 03-code-library: language-specific code and utilities.
+- 05-design-system: neutral global CSS, design tokens, theme adapters and versioned theme references. Application identity and approved themes remain app-specific; global CSS must be namespaced and opt-in.
+- 06-components: reusable UI/engine components grouped by platform and behavior.
+- 12-asset-library: visual/media/font/icon assets with provenance and license records.
+- 16-agent-skills: portable SKILL.md instructions that teach agents how to inspect, validate and reuse the library.
+
+Only extract an asset after source provenance, license/permission, dependencies, security, compatibility and tests are checked. Preserve the original project source and ACC baseline. A library entry can be REVIEW, VERIFIED, ACC, HOLD or DEPRECATED; these states do not automatically change the source project's status. Learning from an asset is allowed; copying or integrating it into another project requires a compatibility review and the destination project's scope/approval. Never copy secrets, private data, user content or unlicensed third-party code.
+
+## 12. Rollout gate
+
+The user approved the architecture and a limited Master-App pilot on 2026-12-12. The pre-pilot native Master-App backup is 1tK05coptMkWhkvO6g39MQOPCCecYJbO_YNngrYZFZg0; readback confirmed the inspected Memori and Universal ranges match. Pilot changes may update existing approved fields, append the approved universal rule and add library documentation/manifest/skill on main. Do not compact existing long memory cells, move rows, add tabs/columns, delete archive records, change retention, or migrate historical project code until a separate scoped review and backup are completed. Master Game and Master Light Novel remain unchanged until their own pilot is approved.
