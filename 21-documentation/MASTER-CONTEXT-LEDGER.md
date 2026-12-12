@@ -62,3 +62,27 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 **Next action**
 - Obtain approval for a small, non-destructive pilot on one Master entity. Before any Sheet write, verify or create the appropriate native Drive backup, update only existing approved fields, read back the exact cells and test resume. Do not bulk-compact historical memory.
+
+
+## 2026-12-12 — MA-CTX-20261212-003 — ACC
+
+**User approval:** ACC the universal context/memory/conversation-history architecture and authorize the first pilot on Master-App. Add a separate Universal Reusable Library for good code, global CSS, design tokens/themes, UI components, utilities, prompts, automation and AI skills. Keep these assets separate from production app code so they can be studied or selectively reused by other authorized projects.
+
+**Storage decision**
+- Use existing Master-App directories: 03-code-library, 05-design-system, 06-components, 12-asset-library, 16-agent-skills; no new repository required.
+- Create a catalog and portable reusable-asset-curation skill. Keep application themes local; global CSS is neutral, namespaced and opt-in.
+- Every asset records source project/path/commit, permission/license, dependencies, compatibility, QA scope and status. Unknown license = internal-only. Source and destination QA are separate.
+- Preserve main-only policy and all project ACC/HOLD/LOCK. Do not overwrite production source or bulk-copy whole applications.
+
+**Backup and evidence**
+- Pre-pilot native backup: Master App — Backup 2026-12-12 Pre Context Memory Pilot.
+- Drive file ID: 1tK05coptMkWhkvO6g39MQOPCCecYJbO_YNngrYZFZg0.
+- URL: https://docs.google.com/spreadsheets/d/1tK05coptMkWhkvO6g39MQOPCCecYJbO_YNngrYZFZg0/edit
+- Parent: official Doc & Data — Snapshot archive folder.
+- Readback: source and backup Memori!A1:M6 match; source and backup Universal!A3:I25 match. This verifies those inspected ranges, not every visual/metadata/runtime aspect of the spreadsheet.
+- Master-App repository changes are documentation/catalog/skill scaffolding on main; production app code and other Master sources are unchanged.
+
+**Scope and next**
+- Master-App pilot only. Update existing approved Master-App Universal/Memori and backup register after verifying the current row/headers; read back exact writes.
+- Master Game and Master Light Novel remain unchanged until separate approval.
+- Reusable entries begin REVIEW; do not mark VERIFIED/ACC without tests and permission evidence.
