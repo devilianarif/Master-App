@@ -203,3 +203,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Data snapshot bridge avoids cloning the full content array. R96 test coverage now asserts the 15-column map and production/publish fields.
 - CDS follow-up commits: c0ef3cb2ed42b45f1b72bbbefd480119cf94ee7e; 8c458259abe68c953de74cb2ed3156b473630a67; 4ef6542b17895fd31cf54e491b5b2cdfba62c670. README and checkpoint synchronization: 33680a763e8f6502a1e320a607285b1978c9040d; 2b2c5b137d28c5f86ddec809ffc8aeda5b18a2e9.
 - Local Desktop/Panel runtime and live Google Sheet read remain pending; no source Sheet writes or permission changes.
+
+
+### CDS R96 local browser recheck correction — 2026-12-12 12:34 WIB
+- Both connected browser tab titles now display 1.1.14, but Desktop and Panel Data pages still show the previous UI; R96 table/detail markers are absent. Version labels are not evidence that the new source module has loaded.
+- Local pull/rebuild/reload, live Google Sheet read and Desktop/Panel browser QA remain PENDING. See the latest correction in the CDS checkpoint: https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-DASHBOARD-DATA-APPLIED-003.md
