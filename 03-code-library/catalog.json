@@ -3,7 +3,7 @@
   "repository": "devilianarif/Master-App",
   "branch": "main",
   "policy": "21-documentation/REUSABLE-ASSET-AND-SKILL-LIBRARY-GOVERNANCE.md",
-  "license_policy": "Repository license not declared; entries are internal-only unless individually licensed.",
+  "license_policy": "No repository-wide license is declared. Public visibility is not a license grant. Only sanitized generic reference assets are allowed here; no private project code or data. Owner-authorized reuse across the user's own projects requires provenance and permission checks.",
   "assets": [
     {
       "id": "CSS-REF-001",
@@ -13,7 +13,7 @@
       "source_commit": "f39aa5f112664c9829125015356120918bde3b76",
       "status": "REVIEW",
       "scope": "reference-only",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "static-inspection-only",
         "evidence": "source readback; no browser QA"
@@ -32,7 +32,7 @@
       "source_commit": "a026d6ac6436e4e55b32b0cb16c14dc3e428042d",
       "status": "REVIEW",
       "scope": "candidate-portable",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "static-inspection-only",
         "evidence": "source readback; automated tests not run"
@@ -52,7 +52,7 @@
       "source_commit": "d647efef52ebeb0366aa732f179f6b9ede761434",
       "status": "REVIEW",
       "scope": "candidate-portable",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "static-inspection-only",
         "evidence": "source readback; TypeScript compile not run"
@@ -70,7 +70,7 @@
       "source_commit": "b815b9367e4b9e0d0b65c4f2cae7997fbdd93414",
       "status": "REVIEW",
       "scope": "candidate-foundation",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "static-inspection-only",
         "evidence": "source readback; visual/browser QA not run"
@@ -88,7 +88,7 @@
       "source_commit": "130a96511b213254daf28147339ca15d14bd5c55",
       "status": "REVIEW",
       "scope": "candidate-component",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "static-inspection-only",
         "evidence": "source readback; visual/browser QA not run"
@@ -106,7 +106,7 @@
       "source_commit": "3fbdf454308e8c5b6d5383c56bdc8805ad908c3f",
       "status": "REVIEW",
       "scope": "candidate-component",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "static-inspection-only",
         "evidence": "source readback; component/browser QA not run"
@@ -125,7 +125,7 @@
       "source_commit": "eaff8a21b496c81eb8ba300c0f88d4062515ec19",
       "status": "REVIEW",
       "scope": "reference-demo-only",
-      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "license": "NO LICENSE DECLARED — OWNER AUTHORIZATION REQUIRED",
       "qa": {
         "status": "source-readback-only",
         "evidence": "HTML source inspected; browser interaction QA not run"
@@ -135,5 +135,6 @@
       ],
       "purpose": "Small demo for modal, toolbar, slider, progress and card components."
     }
-  ]
+  ],
+  "visibility": "public"
 }
