@@ -24,7 +24,7 @@ Do not use to copy an entire application, migrate a project without approval, re
 1. Identify the source project, exact file, version, commit/blob SHA and original purpose.
 2. Read the actual source and its dependencies. Do not infer implementation from screenshots, descriptions or memory alone.
 3. Check ownership, license, attribution, privacy, secrets, credentials, telemetry, network access, filesystem access and destructive behavior.
-4. If the license or permission is unknown, mark UNSPECIFIED / INTERNAL ONLY. Do not publish, redistribute or import third-party code.
+4. If the license or permission is unknown, mark UNSPECIFIED / NO LICENSE GRANT. Master-App is a public repository with no repository-wide license: only sanitized generic examples belong here. Do not copy private/proprietary source code or data into it, and do not redistribute third-party code without a compatible license. Keep private assets in their authorized private source repository or private Drive storage.
 5. Classify scope: universal, platform-specific, engine-specific or project-specific. A project-specific asset may be learned from, but must not be presented as universal.
 6. Extract only the smallest useful unit. Keep the original source untouched; never move or overwrite an ACC artifact.
 7. Remove secrets, private data, project IDs, user content and hard-coded production endpoints.
