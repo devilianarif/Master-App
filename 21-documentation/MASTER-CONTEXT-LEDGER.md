@@ -196,3 +196,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Source audit found A:O estimated payload ~3.59 MB; full A:BZ ~6.49 MB, above the 5 MiB reader cap. CDS reader now supports bounded range A1:O for this default source. No Sheet values or sharing permissions were changed; read remains staged/manual apply.
 - Validation in current session: all 17 runtime parts transformed; R96 Home/Data/client scripts syntax pass; source map/range contracts pass; mocked OAuth range and local route propagation pass. Browser tabs still showed prior UI (Desktop title 1.1.14 but old layout; Panel 1.1.13 old layout), so local pull/rebuild, browser smoke and live Sheet read remain pending. Do not mark runtime PASS until observed.
 - Visual governance remains HARD LOCK: no GPT ImageGen/image_gen/DALL·E; wireframe/layout or Python-authored SVG/PNG only.
+
+
+### CDS R96 follow-up — 2026-12-12
+- Desktop Data table includes Produksi and Tayang; Panel cards hide those two fields for compactness while preserving them in Detail.
+- Data snapshot bridge avoids cloning the full content array. R96 test coverage now asserts the 15-column map and production/publish fields.
+- CDS follow-up commits: c0ef3cb2ed42b45f1b72bbbefd480119cf94ee7e; 8c458259abe68c953de74cb2ed3156b473630a67; 4ef6542b17895fd31cf54e491b5b2cdfba62c670. README and checkpoint synchronization: 33680a763e8f6502a1e320a607285b1978c9040d; 2b2c5b137d28c5f86ddec809ffc8aeda5b18a2e9.
+- Local Desktop/Panel runtime and live Google Sheet read remain pending; no source Sheet writes or permission changes.
