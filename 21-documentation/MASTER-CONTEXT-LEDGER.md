@@ -138,3 +138,15 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - E38 serializer regression remains 11/11 isolated PASS; actual browser backup export/restore remains pending.
 - Current CDS connected browser tabs were stale relative to source 1.1.12. E29 local integration and E34 provider DOM remain pending/HOLD; GitHub Actions stays SKIP.
 - Latest private CDS checkpoint: CTX-CDS-20261212-E30-BUILD-VERIFY-002. CDS remains canonical in its own private repository; no CDS source or runtime data was uploaded to public Master-App.
+
+
+## 2026-12-12 — MA-CTX-20261212-008 — CDS R95 TRUTHFUL AUTO UI
+
+- CDS remains canonical in its private project repository; no CDS source or runtime data was copied to public Master-App.
+- R95 removes generated fake Auto dashboard/queue overlays from served Desktop and Panel views. The real native playlist preset editor and local project queue remain. Auto batch is still HOLD; no fabricated counts/progress are shown.
+- Visible legacy “Demo UI / Demo lokal” copy is normalized to truthful Preview wording and explicitly distinguishes provider connection, AI generation and MP4 rendering availability.
+- CDS source version is now package 0.1.185-ui.1, Desktop/Panel 1.1.13 and extension manifest candidate 0.1.185. The extension builder source is aligned; a fresh candidate build is not yet generated on the user's machine.
+- R95 targeted helper test: 13/13 PASS in the available V8 environment using the exact test file with a minimal Node assert/require shim. This is not a native Node/npm run. Eight code files passed V8 syntax parsing; package.json parsed; static version/fingerprint/preflight/E29 wiring checks passed.
+- Browser connector was unavailable for a post-change visual check. The earlier connected browser tabs were stale versus source; do not claim 1.1.13 is live in Chrome yet.
+- Latest private CDS checkpoint: CTX-CDS-20261212-R95-TRUTHFUL-UI-001. Next: save local work, refresh/restart safely, run npm run test:truthful-ui + test:preflight + integration -- --compile-only, build/test MV3, then continue E38 browser backup, E29 live integration, E31 Chrome handoff. E34 stays HOLD until an approved read-only provider DOM audit.
+- Preserve main-only, port 8164, Nexora Core 1.2.5/Connector 0.1.43 LOCK, GitHub Actions SKIP and all existing user data.
