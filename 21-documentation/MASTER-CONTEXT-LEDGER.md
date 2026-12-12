@@ -164,3 +164,11 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Both connected local CDS views display 1.1.13; earlier compile failure absent. Panel exposes backup and verification controls.
 - Repaired asynchronous binary encoding, missing-database creation during export, and malformed binary verification. Targeted 16/16 regression PASS in isolated V8 with mock browser APIs and non-cryptographic hash shim; native Node and actual browser backup remain pending.
 - Latest private checkpoint: CTX-CDS-20261212-E38-BINARY-HOTFIX-003. No actual backup artifact claimed; regenerate malformed older snapshots. Next: safe sync, native test, representative media export/verify, E29 live smoke and E31 Chrome handoff. E34 HOLD, main only, all protected decisions unchanged.
+
+
+## 2026-12-12 — MASTER VISUAL ASSET PRODUCTION HARD LOCK
+
+- Direct user instruction: GPT ImageGen / image_gen / DALL·E image generation is prohibited for all projects and all image tasks. Never invoke the GPT image-generation feature.
+- New visual deliverables must be wireframe/layouts or SVG/PNG authored with Python. Preserve editable source, provenance, dimensions, rights and QA; distinguish wireframe from production asset.
+- Applies to Master-App, Master Game, Master Light Novel and all current/future projects. Preserve ACC/HOLD/LOCK, canon, approved source assets and project-specific contracts.
+- Canonical policy: `00-governance/VISUAL-ASSET-PRODUCTION-POLICY.md`; checkpoint `CTX-MASTER-20261212-VISUAL-ASSET-NO-GEN-001`.
