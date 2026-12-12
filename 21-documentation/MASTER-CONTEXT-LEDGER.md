@@ -40,3 +40,25 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 
 **Private checkpoint cross-reference (2026-12-12):** The detailed CDS record for this entry is \`CTX-CDS-20261212-MASTER-001\`, committed to the authorized private CDS repository on \`main\` as \`e47dc5948b9e779830ee8d1a1b77d44fb93e1117\`. The public ledger intentionally contains no private source or runtime data.
+
+
+## 2026-12-12 — MA-CTX-20261212-002
+
+**Project/topic:** Universal low-memory context, conversation-history and backup-routing architecture.
+
+**Decision design recorded (REVIEW; no migration authorized)**
+- Separate conversation history, active context, append-only checkpoint archive, canonical artifacts and restorable backups.
+- Keep one compact active resume card per project/entity. Detailed topic records remain in the existing append-only Memori archive with stable IDs.
+- Capture substantive chat context (date, title, project, discussion, reasons, decisions, evidence, next action and source link when available). Full transcript storage remains opt-in and private; no verbatim transcript is copied to public GitHub.
+- Do not duplicate source code, game data, assets or novel prose inside Memory. Keep canonical content in the existing Game Doc/Game Data/Unity or Novel Data/manuscript sources.
+- Preserve the existing Master-App A:M, Master Game A:L and Master Light Novel A:L plus N:S memory structures. No new tabs/columns, no compaction of long cells, no deletion or migration of existing archives until a scoped pilot is explicitly approved.
+- Keep decision, implementation, QA, capture completeness and backup status independent. A checkpoint commit is not proof of runtime/database/media backup.
+- Preserve main-only GitHub workflow and existing risk-based backup retention. Public Master-App repository receives sanitized policy only; private project detail remains in authorized private storage.
+
+**Source and scope**
+- Based on read-only inspection of the current Master-App, Master Game and Master Light Novel Google Sheets and their existing Universal/Memori/Backup structures.
+- No Google Sheet cells were changed. No backups were created in this design-only pass. No full chat transcript was captured.
+- The design is documented in [Context, Memory and Conversation-History Architecture](CONTEXT-MEMORY-AND-CHAT-HISTORY-ARCHITECTURE.md).
+
+**Next action**
+- Obtain approval for a small, non-destructive pilot on one Master entity. Before any Sheet write, verify or create the appropriate native Drive backup, update only existing approved fields, read back the exact cells and test resume. Do not bulk-compact historical memory.
