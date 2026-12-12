@@ -177,7 +177,7 @@ Reusable code, CSS, design tokens, themes, components, utilities, prompts, workf
 - 12-asset-library: visual/media/font/icon assets with provenance and license records.
 - 16-agent-skills: portable SKILL.md instructions that teach agents how to inspect, validate and reuse the library.
 
-Only extract an asset after source provenance, license/permission, dependencies, security, compatibility and tests are checked. Preserve the original project source and ACC baseline. A library entry can be REVIEW, VERIFIED, ACC, HOLD or DEPRECATED; these states do not automatically change the source project's status. Learning from an asset is allowed; copying or integrating it into another project requires a compatibility review and the destination project's scope/approval. Never copy secrets, private data, user content or unlicensed third-party code.
+Only extract an asset after source provenance, license/permission, dependencies, security, compatibility and tests are checked. Preserve the original project source and ACC baseline. A library entry can be REVIEW, VERIFIED, ACC, HOLD or DEPRECATED; these states do not automatically change the source project's status. Learning from an asset is allowed; copying or integrating it into another project requires a compatibility review and the destination project's scope/approval. Never copy secrets, private data, user content or unlicensed third-party code. Master-App is public; it may contain only sanitized generic library references. Private project code stays in its authorized private repository or private Drive storage.
 
 ## 12. Rollout gate
 
