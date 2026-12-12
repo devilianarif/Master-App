@@ -103,3 +103,19 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Master Game, Master Light Novel and all production app source remain unchanged.
 
 **Next:** validate resume in a genuinely fresh chat/session using the active context and latest checkpoint; then audit reusable candidates from private project repositories individually. Promote no asset beyond REVIEW without permission and QA evidence.
+
+
+## 2026-12-12 — MA-CTX-20261212-005 — ACC PUBLIC BACKUP ROUTING
+
+**User decision:** Master-App GitHub may be used as the shared backup/archive destination for applications, games, tools, scripts and documents that do not have their own GitHub repository. Files and code that do not fit safely in Google Sheets must be stored as actual files, with Sheets holding only indexes, metadata, links, hashes and checkpoint references. The user authorizes public use of their own rights-cleared materials in snapshots that are explicitly approved and reviewed.
+
+**Routing and safety**
+- Existing project GitHub remains canonical; Master-App stores pointers unless a separate backup snapshot is requested.
+- No-GitHub projects may use 24-backup/public-archives/<kind>/<project-id>/ after exact-content review and public approval.
+- Private/restricted data, secrets, credentials, personal data and private transcripts remain in the owner-only Drive library or authorized private repository. Third-party assets require compatible rights.
+- Snapshot folders are immutable and append-only; latest.json is a pointer. Do not overwrite old snapshots or delete automatically.
+- Rebuild manifests preserve source, lockfiles, assets, toolchain, build steps, test evidence, hashes and restore instructions. Sheets are not used as code/file containers.
+- Unused projects become ARCHIVED/DEPRECATED first; recompile from verified snapshot when needed. Deletion requires explicit approval and a verified recovery copy.
+- Existing private Drive library remains the destination for non-public assets. This public archive policy does not migrate Master Game or Master Light Novel source without a separate project-specific audit.
+
+**Implementation:** update Backup Center planner and QA, add public archive README/manifest templates, and update context/governance pointers on main. No project source backup was uploaded in this policy change.
