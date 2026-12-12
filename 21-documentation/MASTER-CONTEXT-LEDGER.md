@@ -220,3 +220,14 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Local localhost:8164 runtime has not pulled/rebuilt this latest main source. Next: run preflight and compile-only integration, rebuild/restart safely, verify Home in Desktop and Panel, then verify Studio/Recovery actions remain reachable. Preserve main-only, port 8164, all ACC/HOLD/LOCK and user data.
 
 - Post-commit isolated validation: R96 module/test source syntax and an actual R96 transform over a synthetic assembled-HTML fixture passed in V8; generated scripts parsed, Home host was removed and Studio host retained. This is not the full 17-part npm test or live localhost browser QA; local pull/rebuild remains pending.
+
+
+## 2026-12-12 — CDS R96 Data layout and source mapping repair
+
+- User supplied a screenshot of CDS Data showing a large blank area, advanced Google Sheet settings squeezed into a narrow right column, and the R96 table/detail area below the first viewport.
+- Root cause: legacy R121 Desktop CSS still forced a two-column grid on the source card after R96 moved controls into a nested details panel. The default-source message also remained stale, and the R96 fixed row-6/A:O map was reset when the reader called `selectTab(tab.name)`.
+- Fixed CDS private repository `main`: the source card now uses a single full-width column, a compact source-status row, left-aligned actions and full-width advanced settings. The default source empty-state now correctly says the Sheet is configured and prompts Refresh. The default read now passes header row 6 and the 15-column A:O map through staging.
+- Read remains read-only, bounded to A1:O, diff/review staged and explicit Apply. No Google Sheet writeback, permission change, automatic local apply, or project/cache deletion.
+- Exact R96 regression test executed in V8 with minimal Node assert/fs/path/Buffer shims against all 17 runtime parts: PASS. R96 source/test syntax and generated client scripts PASS. Native local Node/npm and live browser visual QA remain pending.
+- Source commit `b83c218767443d347a96df59a22d7afb26b0e100`; test commit `f299942e9efe081e653775363134002aa71228f4`; checkpoint `CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005` commit `f2ce75b728cb05a98a6518f2c2f55647d709c685`; README pointer commit `36f24a3afd78c742ae514c70905857cbc4728d13`.
+- Next: safe main sync/rebuild on localhost:8164, visually verify Desktop and Panel Data layouts, Refresh to stage the default Sheet, check row 6 / A:O mapping, then Apply only after reviewing the diff. Preserve main-only, protected ACC/HOLD/LOCK and all user data.
