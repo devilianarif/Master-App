@@ -252,3 +252,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - CDS target versions: package 0.1.187-ui.1; Desktop/Panel 1.1.15. Extension candidate 0.1.187 / 1.1.15 Local Mirror + Data Test Workflow. Automation Controller 1.0.16 remains a separate application.
 - Source-level validation: all 17 R93 runtime parts transformed in V8; generated scripts syntax PASS; R96 regression test PASS with a minimal V8 Node shim. Native Node/npm, local pull/rebuild, extension build, actual CSV/Sheet smoke tests and browser E2E remain PENDING.
 - Public-safe continuity only. Full technical detail and source commits remain in the private CDS checkpoint: [CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005](https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005.md).
+
+## 2026-12-12 — MA-CTX20261212-011 — CDS selected-import async safety verification
+
+- Final source audit found that CDS E25 local apply uses an asynchronous Web Lock. The new selected-import path now awaits the guarded apply and receipt before reporting success.
+- The original source candidate preview is retained if storage apply is rejected; the prior local Data list remains protected.
+- Final source-level V8 validation: all 17 runtime parts transform, generated Dashboard/Data scripts parse, and the R96 regression test passes with a minimal Node shim. Native Node/npm and local browser QA remain pending.
+- Technical detail remains in the private CDS checkpoint: [CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005](https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005.md).
