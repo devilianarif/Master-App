@@ -86,3 +86,6 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Master-App pilot only. Update existing approved Master-App Universal/Memori and backup register after verifying the current row/headers; read back exact writes.
 - Master Game and Master Light Novel remain unchanged until separate approval.
 - Reusable entries begin REVIEW; do not mark VERIFIED/ACC without tests and permission evidence.
+
+
+**Public repository boundary:** Master-App is a public GitHub repository and has no repository-wide license. The reusable library there contains sanitized generic references only. Private/proprietary code from production apps must remain in its authorized private repository or private Drive storage; public visibility is not a license grant. This boundary was confirmed during the pilot audit.
