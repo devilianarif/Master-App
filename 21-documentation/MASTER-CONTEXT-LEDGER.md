@@ -179,3 +179,9 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - User-selected layout: Dashboard without visible Backup/Recovery controls; Desktop Data uses a table with a selected-content detail panel below; Panel remains responsive and compact.
 - Python-authored wireframe SVG/PNG files saved privately in the user's Drive folder. These are review artifacts only; no CDS source, live Sheet or production data changed. Count 3,638 and screenshot rows remain provisional pending live refresh.
 - CDS checkpoint: CTX-CDS-20261212-R96-DASHBOARD-DATA-WIREFRAME-001. Design is not ACC implementation. The hard no-GPT-ImageGen policy is separately recorded in `00-governance/VISUAL-ASSET-PRODUCTION-POLICY.md`.
+
+
+## 2026-12-12 — CDS Panel responsive wireframe added
+
+- Added a Python-authored compact Panel Data wireframe alongside Dashboard and Desktop Data. It uses responsive cards and a selected-content detail panel; all six PNG/SVG artifacts are stored in a private Drive folder.
+- Design remains REVIEW only; no CDS code, project data or source Sheet changed. Latest private checkpoint: CTX-CDS-20261212-R96-PANEL-WIREFRAME-002.
