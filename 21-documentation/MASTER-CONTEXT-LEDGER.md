@@ -119,3 +119,13 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Existing private Drive library remains the destination for non-public assets. This public archive policy does not migrate Master Game or Master Light Novel source without a separate project-specific audit.
 
 **Implementation:** update Backup Center planner and QA, add public archive README/manifest templates, and update context/governance pointers on main. No project source backup was uploaded in this policy change.
+
+
+## 2026-12-12 — MA-CTX-20261212-006 — CDS E30+ CONTINUATION
+
+- CDS private repository remains the canonical source because it already has its own GitHub. No CDS production source was copied into the public Master-App archive.
+- E38 backup serializer and its IndexedDB mock were corrected on CDS main: getAll/getAllKeys cardinality is checked and TypedArray bytes count toward the bounded snapshot size.
+- Targeted Node v22.16.0 test result: E38 11/11 PASS using the exact current source/test files and mock IndexedDB. Real browser backup/restore remains pending.
+- E30/E31 remain local extension candidate/isolated package QA; actual Chrome installation and Full/Panel handoff are not certified. E29 historical local-engine workflow failed; GitHub Actions remains SKIP. E34 provider DOM remains HOLD pending explicit user action and an open provider tab.
+- Read-only browser observation found the open CDS tabs behind current source versions; do not treat them as latest runtime. Detailed status and exact next gates are in the private CDS checkpoint CTX-CDS-20261212-E38-TEST-FIX-001.
+- Continue only unfinished E30+ work. Preserve main-only, port 8164, Nexora Core/Connector LOCK, all project ACC/HOLD, and existing user data.
