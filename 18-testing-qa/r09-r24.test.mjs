@@ -33,8 +33,12 @@ function runChecks(assert) {
  test("relative paths",()=>assert(safeRelativePath("source/main.cs")));
  test("unsafe paths",()=>assert(["../x","a/../x","C:/x","/x","a\\b","a/%2e","a/NUL.txt","a. ","a//b"].every(p=>!safeRelativePath(p))));
  const b={id:"demo",kind:"application",visibility:"private",approved:true,reviewed:true,containsRestrictedData:false};
- test("backup eligible only manual",()=>assert(backupPlan(b).destination==="24-backup/application/demo/latest"));
- test("public backup local only",()=>assert(backupPlan({...b,visibility:"public"}).state==="local-only"));
+ test("private project requires private storage",()=>assert(backupPlan(b).state==="private-storage-required"));
+ const publicBackup={...b,visibility:"public"};
+ test("public backup eligible only after approval and review",()=>assert(backupPlan(publicBackup).destination==="24-backup/public-archives/application/demo/snapshots/<utc-timestamp>-<source-commit>"&&backupPlan(publicBackup).latestPointer==="24-backup/public-archives/application/demo/latest.json"));
+ test("public archive is immutable and not auto-deleted",()=>assert(backupPlan(publicBackup).policy==="IMMUTABLE_SNAPSHOTS_NO_AUTO_DELETE"));
+ test("public backup unapproved local only",()=>assert(backupPlan({...publicBackup,approved:false}).state==="local-only"));
+ test("public backup unreviewed local only",()=>assert(backupPlan({...publicBackup,reviewed:false}).state==="local-only"));
  test("backup unreviewed",()=>assert(backupPlan({...b,reviewed:false}).state==="local-only"));
  test("backup restricted",()=>assert(backupPlan({...b,containsRestrictedData:true}).state==="blocked"));
  test("backup invalid identity",()=>throws(()=>backupPlan({...b,id:"../x"})));
