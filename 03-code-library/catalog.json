@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "devilianarif/Master-App",
+  "branch": "main",
+  "policy": "21-documentation/REUSABLE-ASSET-AND-SKILL-LIBRARY-GOVERNANCE.md",
+  "license_policy": "Repository license not declared; entries are internal-only unless individually licensed.",
+  "assets": [
+    {
+      "id": "CSS-REF-001",
+      "name": "Neutral CSS Reference",
+      "type": "css",
+      "path": "03-code-library/css/reference.css",
+      "source_commit": "f39aa5f112664c9829125015356120918bde3b76",
+      "status": "REVIEW",
+      "scope": "reference-only",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "static-inspection-only",
+        "evidence": "source readback; no browser QA"
+      },
+      "compatibility": [
+        "plain HTML",
+        "modern CSS"
+      ],
+      "purpose": "Minimal neutral page baseline and visible keyboard focus."
+    },
+    {
+      "id": "JS-UTIL-001",
+      "name": "Normalize Progress",
+      "type": "javascript-utility",
+      "path": "03-code-library/javascript/normalize-progress.mjs",
+      "source_commit": "a026d6ac6436e4e55b32b0cb16c14dc3e428042d",
+      "status": "REVIEW",
+      "scope": "candidate-portable",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "static-inspection-only",
+        "evidence": "source readback; automated tests not run"
+      },
+      "compatibility": [
+        "ES modules",
+        "Node.js",
+        "browser bundlers"
+      ],
+      "purpose": "Clamp finite numeric progress to 0–100 and preserve unknown input as null."
+    },
+    {
+      "id": "TS-RESULT-001",
+      "name": "Transport-neutral Result",
+      "type": "typescript-contract",
+      "path": "03-code-library/typescript/result.ts",
+      "source_commit": "d647efef52ebeb0366aa732f179f6b9ede761434",
+      "status": "REVIEW",
+      "scope": "candidate-portable",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "static-inspection-only",
+        "evidence": "source readback; TypeScript compile not run"
+      },
+      "compatibility": [
+        "TypeScript"
+      ],
+      "purpose": "Discriminated success/failure result contract with validated error codes."
+    },
+    {
+      "id": "DS-TOKENS-001",
+      "name": "Scoped Neutral Tokens",
+      "type": "design-system-css",
+      "path": "05-design-system/global-css/tokens.css",
+      "source_commit": "b815b9367e4b9e0d0b65c4f2cae7997fbdd93414",
+      "status": "REVIEW",
+      "scope": "candidate-foundation",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "static-inspection-only",
+        "evidence": "source readback; visual/browser QA not run"
+      },
+      "compatibility": [
+        "modern CSS"
+      ],
+      "purpose": "Namespaced neutral theme tokens and reduced-motion/focus baseline."
+    },
+    {
+      "id": "DS-LOADING-001",
+      "name": "Minimal Loading Reference",
+      "type": "design-system-css",
+      "path": "05-design-system/global-css/loading.css",
+      "source_commit": "130a96511b213254daf28147339ca15d14bd5c55",
+      "status": "REVIEW",
+      "scope": "candidate-component",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "static-inspection-only",
+        "evidence": "source readback; visual/browser QA not run"
+      },
+      "compatibility": [
+        "modern CSS"
+      ],
+      "purpose": "Scoped startup/loading states with indeterminate and known progress presentation."
+    },
+    {
+      "id": "UI-COMP-001",
+      "name": "Scoped Web Component Styles",
+      "type": "component-css",
+      "path": "06-components/web/components.css",
+      "source_commit": "3fbdf454308e8c5b6d5383c56bdc8805ad908c3f",
+      "status": "REVIEW",
+      "scope": "candidate-component",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "static-inspection-only",
+        "evidence": "source readback; component/browser QA not run"
+      },
+      "compatibility": [
+        "modern HTML",
+        "modern CSS"
+      ],
+      "purpose": "Scoped card, toolbar, grid, scroll and dialog styles."
+    },
+    {
+      "id": "UI-LAB-001",
+      "name": "Master Component Lab",
+      "type": "html-demo",
+      "path": "06-components/web/component-lab.html",
+      "source_commit": "eaff8a21b496c81eb8ba300c0f88d4062515ec19",
+      "status": "REVIEW",
+      "scope": "reference-demo-only",
+      "license": "UNSPECIFIED / INTERNAL ONLY",
+      "qa": {
+        "status": "source-readback-only",
+        "evidence": "HTML source inspected; browser interaction QA not run"
+      },
+      "compatibility": [
+        "modern browser"
+      ],
+      "purpose": "Small demo for modal, toolbar, slider, progress and card components."
+    }
+  ]
+}
