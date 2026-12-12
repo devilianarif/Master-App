@@ -157,3 +157,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - User reported Panel compilation failure on localhost. Fixed E09 template composition, E35 progress callback compatibility and R95 cleanup boundaries in the private project repository, main only.
 - Scoped isolated assembly and syntax checks: Panel 88/88, Desktop 92/92; helper regression 16/16. Mocked dependencies; actual local runtime remains pending. No project data changed.
 - Latest private checkpoint: CTX-CDS-20261212-R95-COMPILE-HOTFIX-002. Preserve port, version identity, ACC/HOLD and connector LOCK. Next: safe local sync/restart and native compile test.
+
+
+## 2026-12-12 — CDS E38 binary hotfix and runtime recovery
+
+- Both connected local CDS views display 1.1.13; earlier compile failure absent. Panel exposes backup and verification controls.
+- Repaired asynchronous binary encoding, missing-database creation during export, and malformed binary verification. Targeted 16/16 regression PASS in isolated V8 with mock browser APIs and non-cryptographic hash shim; native Node and actual browser backup remain pending.
+- Latest private checkpoint: CTX-CDS-20261212-E38-BINARY-HOTFIX-003. No actual backup artifact claimed; regenerate malformed older snapshots. Next: safe sync, native test, representative media export/verify, E29 live smoke and E31 Chrome handoff. E34 HOLD, main only, all protected decisions unchanged.
