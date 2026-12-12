@@ -1,0 +1,13 @@
+{
+  "schema": "master-app.archive-pointer",
+  "schemaVersion": 1,
+  "projectId": "example-game",
+  "snapshotId": "2026-12-12T000000Z-examplecommit",
+  "snapshotPath": "game/example-game/snapshots/2026-12-12T000000Z-examplecommit",
+  "manifestPath": "game/example-game/snapshots/2026-12-12T000000Z-examplecommit/manifest.json",
+  "manifestSha256": "<64-hex-sha256>",
+  "sourceCommit": null,
+  "verifiedAt": null,
+  "status": "REVIEW",
+  "previousSnapshotId": null
+}
