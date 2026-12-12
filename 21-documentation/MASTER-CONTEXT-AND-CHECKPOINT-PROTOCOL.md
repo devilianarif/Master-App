@@ -78,3 +78,7 @@ Next action:
 ## 7. Completion gate
 
 A task is not "saved" until the relevant Master-App ledger entry and project checkpoint are committed to GitHub and the resulting commit URLs are verified. A runtime/data backup is not "done" until the actual backup artifact is present and its verification succeeds.
+
+
+## Low-memory context and chat history
+Follow [Context, Memory and Conversation-History Architecture](CONTEXT-MEMORY-AND-CHAT-HISTORY-ARCHITECTURE.md) for the separation between active resume cards, append-only topic archives, canonical artifacts, chat-history permissions and backup routing. Existing ACC rules and schemas remain authoritative until a scoped pilot is approved.
