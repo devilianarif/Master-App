@@ -129,3 +129,12 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - E30/E31 remain local extension candidate/isolated package QA; actual Chrome installation and Full/Panel handoff are not certified. E29 historical local-engine workflow failed; GitHub Actions remains SKIP. E34 provider DOM remains HOLD pending explicit user action and an open provider tab.
 - Read-only browser observation found the open CDS tabs behind current source versions; do not treat them as latest runtime. Detailed status and exact next gates are in the private CDS checkpoint CTX-CDS-20261212-E38-TEST-FIX-001.
 - Continue only unfinished E30+ work. Preserve main-only, port 8164, Nexora Core/Connector LOCK, all project ACC/HOLD, and existing user data.
+
+
+## 2026-12-12 — MA-CTX-20261212-007 — CDS E30 BUILD
+
+- E30 Manifest V3 candidate builder was executed in an isolated Node v22.16.0 environment using the current main builder and DOM-audit source. The seven expected package files and restricted permission manifest passed structural checks.
+- This does not mean the extension is installed in Chrome or that Full/Panel handoff is browser-verified. E31's previously recorded 29/29 isolated test remains separate from native Chrome QA.
+- E38 serializer regression remains 11/11 isolated PASS; actual browser backup export/restore remains pending.
+- Current CDS connected browser tabs were stale relative to source 1.1.12. E29 local integration and E34 provider DOM remain pending/HOLD; GitHub Actions stays SKIP.
+- Latest private CDS checkpoint: CTX-CDS-20261212-E30-BUILD-VERIFY-002. CDS remains canonical in its own private repository; no CDS source or runtime data was uploaded to public Master-App.
