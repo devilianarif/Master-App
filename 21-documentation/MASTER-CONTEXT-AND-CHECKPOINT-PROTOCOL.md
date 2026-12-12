@@ -82,3 +82,7 @@ A task is not "saved" until the relevant Master-App ledger entry and project che
 
 ## Low-memory context and chat history
 Follow [Context, Memory and Conversation-History Architecture](CONTEXT-MEMORY-AND-CHAT-HISTORY-ARCHITECTURE.md) for the separation between active resume cards, append-only topic archives, canonical artifacts, chat-history permissions and backup routing. Existing ACC rules and schemas remain authoritative until a scoped pilot is approved.
+
+
+## Reusable asset capture
+When a code/design/skill item is demonstrably reusable, record a pointer in the relevant project checkpoint and add a separate catalog entry under the approved Master-App library structure. Keep the source project unchanged. Record provenance, main commit/blob SHA, license/permission, dependencies, compatibility, tests and status. A reusable library entry is not automatically ACC for every destination project. Use the reusable-asset-curation skill and preserve destination ACC/HOLD/LOCK.
