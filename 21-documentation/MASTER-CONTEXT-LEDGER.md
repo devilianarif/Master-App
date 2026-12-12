@@ -185,3 +185,14 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 - Added a Python-authored compact Panel Data wireframe alongside Dashboard and Desktop Data. It uses responsive cards and a selected-content detail panel; all six PNG/SVG artifacts are stored in a private Drive folder.
 - Design remains REVIEW only; no CDS code, project data or source Sheet changed. Latest private checkpoint: CTX-CDS-20261212-R96-PANEL-WIREFRAME-002.
+
+
+## 2026-12-12 — Content Director Studio R96 Dashboard/Data Implementation
+
+- User approved applying CDS Dashboard/Data wireframe R01. Canonical project checkpoint: [CTX-CDS-20261212-R96-DASHBOARD-DATA-APPLIED-003](https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-DASHBOARD-DATA-APPLIED-003.md).
+- CDS repository remains main-only. Implementation package target 0.1.186-ui.1; Desktop and Panel UI target 1.1.14.
+- Dashboard: counts derive from local project metadata; recent project list and All Projects toggle; activity reflects actual save status. Backup/recovery toolbar is hidden on Dashboard only via CSS; handlers and Studio/Recovery entry points are preserved.
+- Data: default read-only source is Google Sheet Konten Data / Yang Benar ?, GID 0, header row 6, data row 7. Main table A:O maps 15 fields; NK, Topik and Judul remain distinct. Search Topik/Judul/Caption/NK; filters Playlist/Status/Platform/Rasio; Desktop table and Panel cards; detail tabs Detail/Naskah/AI Prompt/Catatan.
+- Source audit found A:O estimated payload ~3.59 MB; full A:BZ ~6.49 MB, above the 5 MiB reader cap. CDS reader now supports bounded range A1:O for this default source. No Sheet values or sharing permissions were changed; read remains staged/manual apply.
+- Validation in current session: all 17 runtime parts transformed; R96 Home/Data/client scripts syntax pass; source map/range contracts pass; mocked OAuth range and local route propagation pass. Browser tabs still showed prior UI (Desktop title 1.1.14 but old layout; Panel 1.1.13 old layout), so local pull/rebuild, browser smoke and live Sheet read remain pending. Do not mark runtime PASS until observed.
+- Visual governance remains HARD LOCK: no GPT ImageGen/image_gen/DALL·E; wireframe/layout or Python-authored SVG/PNG only.
