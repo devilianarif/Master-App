@@ -21,8 +21,8 @@ A checkpoint is not a transcript. A Git commit is not a database/media backup. C
 - **Master Game:** game-domain rules, game catalog, game-specific memory and workflow. Its official six tabs remain Main, Universal, Database, Alur Produksi, Script Unity and Memori.
 - **Master Light Novel:** novel catalog, author authority, canon rules, novel-specific memory and workflow. Its official five tabs remain Main, Universal, Database, Alur Produksi and Memori.
 - **Project sources:** the actual Game Doc/Game Data/Unity repository or the actual Novel Data/manuscript documents remain authoritative for their respective content.
-- **GitHub:** code and versioned technical checkpoints in the appropriate project repository, using the existing main-only policy. The public Master-App repository may contain only sanitized universal rules and templates.
-- **Google Drive:** native Sheets/Docs, GDDs, manuscripts, project data and explicitly authorized private conversation archives.
+- **GitHub:** code and versioned technical checkpoints in the appropriate project repository, using the existing main-only policy. If an app has no GitHub, Master-App may host a user-approved public archive under 24-backup/public-archives/ after exact content, ownership, license and security review. If an app already has its own GitHub, that repository remains canonical; Master-App stores an index/pointer unless a separate snapshot is explicitly requested. Private/restricted data stays in owner-only Drive or the authorized private repository.
+- **Google Drive:** native Sheets/Docs, GDDs, manuscripts, project data and explicitly authorized private conversation archives. Use Sheets for indexes, metadata, status and links—not as a binary/source-code store. Actual files too large for cells belong in the appropriate GitHub archive or Drive folder.
 - **Local/private storage:** IndexedDB, Firestore exports, local databases, generated media and runtime-specific state when GitHub or Drive cannot faithfully preserve them.
 - **ChatGPT Memory:** a small supporting summary where available; never the sole source and never assumed to capture every chat automatically or in the background.
 
@@ -93,7 +93,7 @@ Default chat capture is **context-only**, not verbatim transcript storage.
 
 Store the conversation title, date, project/entity, topic summary, important user instructions, reasoning/alternatives, decisions, evidence, result and next action, plus a source link/ID only when it is genuinely available.
 
-Full transcript, full message export, or raw chat archive is stored only after explicit user authorization and only in private authorized storage (for example a private Drive Doc). Never put full transcripts, personal data, credentials, private source or proprietary content in the public Master-App repository.
+Full transcript, full message export, or raw chat archive is stored only after explicit user authorization and only in private authorized storage (for example a private Drive Doc). Never put full transcripts, personal data, credentials, private source or proprietary content in the public Master-App repository. The user's separate approval for public project archives does not authorize publication of chat history or restricted data.
 
 If the conversation cannot be accessed or linked, mark the capture as PARTIAL/MISSING and state the limitation. Do not claim full history, automatic background capture, or guaranteed cross-account/chat access.
 
