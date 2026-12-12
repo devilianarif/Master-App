@@ -1,0 +1,71 @@
+{
+  "schema": "master-app.public-archive",
+  "schemaVersion": 1,
+  "project": {
+    "id": "example-game",
+    "name": "Example Game",
+    "kind": "game",
+    "version": "0.1.0"
+  },
+  "snapshot": {
+    "id": "2026-12-12T000000Z-examplecommit",
+    "createdAt": "2026-12-12T00:00:00Z",
+    "previousSnapshot": null,
+    "state": "REVIEW"
+  },
+  "source": {
+    "repository": null,
+    "branch": "main",
+    "commit": null,
+    "canonicalSource": "local project folder"
+  },
+  "publication": {
+    "visibility": "public",
+    "ownerApproval": "REQUIRED",
+    "contentReview": "PENDING",
+    "rights": "owner-authored-or-compatible-license-only",
+    "thirdPartyNotices": []
+  },
+  "files": [
+    {
+      "path": "source/main.cs",
+      "size": 1234,
+      "sha256": "<64-hex-sha256>",
+      "mime": "text/plain"
+    }
+  ],
+  "excluded": [
+    {
+      "path": ".env",
+      "reason": "secret"
+    }
+  ],
+  "build": {
+    "entrypoints": [
+      "source/main.cs"
+    ],
+    "toolchain": [
+      "Unity version"
+    ],
+    "dependencies": [],
+    "commands": [
+      "Open project in Unity Hub",
+      "Restore packages",
+      "Build target"
+    ],
+    "environmentVariableNames": []
+  },
+  "qa": {
+    "status": "REVIEW",
+    "tests": [],
+    "knownLimits": []
+  },
+  "restore": {
+    "instructions": "See restore.md; restore into a new directory and verify hashes before use.",
+    "verified": false
+  },
+  "lifecycle": {
+    "status": "ACTIVE",
+    "deleteApprovalRequired": true
+  }
+}
