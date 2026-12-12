@@ -150,3 +150,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Browser connector was unavailable for a post-change visual check. The earlier connected browser tabs were stale versus source; do not claim 1.1.13 is live in Chrome yet.
 - Latest private CDS checkpoint: CTX-CDS-20261212-R95-TRUTHFUL-UI-001. Next: save local work, refresh/restart safely, run npm run test:truthful-ui + test:preflight + integration -- --compile-only, build/test MV3, then continue E38 browser backup, E29 live integration, E31 Chrome handoff. E34 stays HOLD until an approved read-only provider DOM audit.
 - Preserve main-only, port 8164, Nexora Core 1.2.5/Connector 0.1.43 LOCK, GitHub Actions SKIP and all existing user data.
+
+
+## 2026-12-12 — CDS R95 compile hotfix
+
+- User reported Panel compilation failure on localhost. Fixed E09 template composition, E35 progress callback compatibility and R95 cleanup boundaries in the private project repository, main only.
+- Scoped isolated assembly and syntax checks: Panel 88/88, Desktop 92/92; helper regression 16/16. Mocked dependencies; actual local runtime remains pending. No project data changed.
+- Latest private checkpoint: CTX-CDS-20261212-R95-COMPILE-HOTFIX-002. Preserve port, version identity, ACC/HOLD and connector LOCK. Next: safe local sync/restart and native compile test.
