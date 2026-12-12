@@ -89,3 +89,17 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 
 **Public repository boundary:** Master-App is a public GitHub repository and has no repository-wide license. The reusable library there contains sanitized generic references only. Private/proprietary code from production apps must remain in its authorized private repository or private Drive storage; public visibility is not a license grant. This boundary was confirmed during the pilot audit.
+
+
+## 2026-12-12 — MA-CTX-20261212-004 — MASTER-APP PILOT CAPTURE
+
+- Native pre-pilot backup created and registered: 1tK05coptMkWhkvO6g39MQOPCCecYJbO_YNngrYZFZg0.
+- Added the approved Universal Reusable Asset & Skill Library standard to existing Master-App Universal row 14; no new tab or column.
+- Updated existing Master-App Memori row 4 fields D/F/G/I/J/K/L/M with the approved architecture, backup pointer, public-repository boundary and active next action.
+- Updated Backup & Recovery row 9 to capture/readback PASS and resume test PENDING; added library governance at row 22; registered native backup at Backup Dokumen row 64.
+- Readback verified the written rows/fields and formatting. Pre-pilot copy remains unchanged; inspected ranges in that copy still represent the pre-change baseline.
+- Resume-package structural check: 10/10 checks PASS (entity, ACC decision, active context, reusable library, backup pointer, next action, public-repo boundary, Universal rule, backup register, resume status). This is a structural/readback check, not a real fresh-chat cross-session test.
+- Master-App GitHub main contains the architecture, reusable-asset governance, code catalog, portable skill and README links. The repository is PUBLIC; only sanitized generic references are allowed there. Private/proprietary app source remains in its authorized private repository or private Drive.
+- Master Game, Master Light Novel and all production app source remain unchanged.
+
+**Next:** validate resume in a genuinely fresh chat/session using the active context and latest checkpoint; then audit reusable candidates from private project repositories individually. Promote no asset beyond REVIEW without permission and QA evidence.
