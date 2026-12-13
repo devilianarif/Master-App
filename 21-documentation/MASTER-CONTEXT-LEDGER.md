@@ -439,3 +439,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-CDS-20261213-TK-CHARACTER-021
 
 **Project/topic:** Local character-reference reuse repair, scoped to existing Faceless workflow. Source change committed and readback verified in private project; six isolated source/transform checks passed, native browser persistence and reference parity pending. Existing Master App Memori updated and verified; history and protected decisions retained. Next: stable cast identity and per-scene mapping. No provider request, deployment or runtime backup.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-CHARACTER-022
+
+**Project/topic:** Local character cast validation and guarded project metadata integration. Project source and test fixtures committed; 34 isolated checks across validation, transformation and recovery-copy scopes, source readback verified. Existing Master App Memori synchronized and verified, history retained. Actual asset resolution, image processing, browser/runtime and provider attachment pending. No release deployment or runtime backup. Next: scene image reference pipeline.
