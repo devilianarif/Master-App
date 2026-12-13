@@ -344,3 +344,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-006
 
 **Project/topic:** Publisher detail modal balance R11. APS v0.3.217 main `6677046108805c1259dc257b58b7aed358ffe704`. Equal desktop panel widths, single paired-field grid in queue, date/time adjacent, native-ratio preview, compact Publish details. Daftar Konten reference and prior card/toolbar decisions protected. Generated classic script syntax 19/19 PASS; isolated assertions 22/22 PASS. Browser visual/player QA pending; no deployment, runtime backup, new DB operations or schedule changes. Master spreadsheet pending. Next verify actual local layout.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-007
+
+**Project/topic:** Publisher compact modal height and flexible caption R12. APS v0.3.218 main `9e11d0aa4eb07cd176efdbf43d29c9fe7fb7cca8`. Antrean/Publish top alignment, stretch right details, caption grows into available height with bounded scroll; existing paired fields, preview aspect, locks and Daftar Konten reference protected. Generated classic script syntax 19/19 PASS; isolated assertions 23/23 PASS. Browser visual/player QA pending; no deployment, runtime backup, new DB operations or schedule changes. Master spreadsheet pending. Next verify actual portrait/landscape and long caption layout on localhost.
