@@ -384,3 +384,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-014
 
 **Project/topic:** R18 flat source detail form, topic beside title, larger bounded caption. APS v0.3.224 main `b5eaad07197fe30ee97e88770a24dce674545a8b`. Topic reflects live/cached metadata and is cleaned up on close; fallback preserved. Individual form wrapper backgrounds/borders removed, preview caps unchanged, caption expanded. Antrean/Publish and data behavior unchanged. Generated syntax 19/19 and isolated assertions 29/29 PASS; actual browser visual QA pending. No deploy, backup or new database operations. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-015
+
+**Project/topic:** User explicitly ACC/LOCK Daftar Konten R18, baseline APS v0.3.224 `b5eaad07197fe30ee97e88770a24dce674545a8b`. Protect its modal implementation and styling until user unlocks. R19 Antrean-only flat detail implemented in APS v0.3.225 main `b6d86a717d8e41f2ccb08e7cbf98610ae454eaa6`: compact read-only title, paired fields, no individual field cards, flexible bounded caption, source schedule hint. Existing media controls, locks, validation and permissions preserved. Publish and source modal unchanged. Generated syntax 19/19 and isolated assertions 30/30 PASS. Actual browser QA pending. No deployment, backup or new database operations. Master spreadsheet pending.
