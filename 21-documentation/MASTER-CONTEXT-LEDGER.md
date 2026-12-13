@@ -314,3 +314,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-006 — ACC
 
 **Project/topic:** Publisher List R03 / Grid R04 design ACC and implementation. APS v0.3.212 on main, commit `b8f52c9e6bb5d8db75ae6662792cabb2e1d192f7`. Native-ratio compact horizontal previews, separate list metadata with separators, full platform names/icons, modal-only row actions, R04 toolbar retained. Generated syntax verified for 19 classic inline scripts; browser visual and interaction QA pending. No deployment, runtime backup or additional cloud filtering operations. Master spreadsheet pending. Next: verify live full/panel layouts, aspect ratios, selection and modal action paths before runtime QA PASS.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-001
+
+**Project/topic:** Publisher detail modal parity and icon-only platform cells. APS v0.3.213 main `016d0026ce9c67fb2d0208b3c63f35271acedadf`. Known platform icons separated by subtle dividers with accessible labels; shared modal shell, media-left/detail-right and responsive stacking; distinct stage actions and ACC card design retained. Generated classic inline scripts syntax 19/19 PASS, browser interaction/player QA pending. No deployment, data backup or new cloud operations. Master spreadsheet synchronization pending. Next verify actual local modal layouts and interactions.
