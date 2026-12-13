@@ -259,3 +259,13 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - The original source candidate preview is retained if storage apply is rejected; the prior local Data list remains protected.
 - Final source-level V8 validation: all 17 runtime parts transform, generated Dashboard/Data scripts parse, and the R96 regression test passes with a minimal Node shim. Native Node/npm and local browser QA remain pending.
 - Technical detail remains in the private CDS checkpoint: [CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005](https://github.com/devilianarif/Content-Director-Studio/blob/main/docs/checkpoints/CTX-CDS-20261212-R96-DATA-LAYOUT-FIX-005.md).
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-001
+
+**Project/topic:** Publisher toolbar standardization across three workflow stages. Baseline v0.3.209; discussion REVIEW, implementation HOLD pending ACC.
+
+- Shared visual hierarchy, flexible search, context-specific filters and inline selection/actions; no detached selection toolbar.
+- Keep stage-specific controls and distinguish available integrations from proposed features. Preserve prior approved removal of redundant source toolbar controls.
+- Next: review proposal, approve scoped implementation, validate actual panel widths and source/cache behavior.
+- Detailed project checkpoint committed to authorized APS repository main: `47a62393bbbe68bd689c726fd5db5565b0aeccb2`. No UI change, runtime QA, data backup or release in this discussion. Vercel HOLD.
