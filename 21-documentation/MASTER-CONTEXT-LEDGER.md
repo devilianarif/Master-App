@@ -389,3 +389,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-015
 
 **Project/topic:** User explicitly ACC/LOCK Daftar Konten R18, baseline APS v0.3.224 `b5eaad07197fe30ee97e88770a24dce674545a8b`. Protect its modal implementation and styling until user unlocks. R19 Antrean-only flat detail implemented in APS v0.3.225 main `b6d86a717d8e41f2ccb08e7cbf98610ae454eaa6`: compact read-only title, paired fields, no individual field cards, flexible bounded caption, source schedule hint. Existing media controls, locks, validation and permissions preserved. Publish and source modal unchanged. Generated syntax 19/19 and isolated assertions 30/30 PASS. Actual browser QA pending. No deployment, backup or new database operations. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-016
+
+**Project/topic:** R20 Antrean detail refinements, APS v0.3.226 main `6527219077715dd9a5e1a31522033974c0df11de`. Daftar Konten R18 remains ACC/LOCK. Queue topic beside header sourced from stored plan or unique matching source cache; centered media headings and media icons below preview; native time picker on field click with fallback; release action separated left, existing confirmation retained. Source modal unchanged; validation and Publish read-only behavior preserved. Generated syntax 19/19, isolated assertions 31/31, topic helper cases 6/6 PASS. Browser visual/interaction QA pending; no deployment or new database operations; Master spreadsheet pending.
