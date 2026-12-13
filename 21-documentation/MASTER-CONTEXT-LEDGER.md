@@ -434,3 +434,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-CDS-20261213-TK-INTEGRATION-020
 
 **Project/topic:** Faceless production-engine continuity and context synchronization. Project checkpoint recorded in the authorized private repository; existing Master App Memori record updated in place and readback verified. Earlier decisions/history retained; no schema change. Conversation capture PARTIAL; original reference implementation and real end-to-end parity remain unverified. Next: scoped character/reference, image, audio and render validation. No app deployment or runtime-data backup in this checkpoint.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-CHARACTER-021
+
+**Project/topic:** Local character-reference reuse repair, scoped to existing Faceless workflow. Source change committed and readback verified in private project; six isolated source/transform checks passed, native browser persistence and reference parity pending. Existing Master App Memori updated and verified; history and protected decisions retained. Next: stable cast identity and per-scene mapping. No provider request, deployment or runtime backup.
