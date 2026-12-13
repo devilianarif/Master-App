@@ -284,3 +284,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-004
 
 **Project/topic:** Publisher toolbar R04 minimalist correction. User requests a single Media Directory button with connection indication, compact platform icons, and removal of redundant Filter menu. Proposed direct essential filters and selection controls only, preserving capability boundaries and prior decisions. REVIEW, implementation HOLD, baseline v0.3.209. Detailed APS checkpoint: `c30053e98271f99a2daabb19c3827652dab8cf74`. No UI code, release, runtime QA or data backup; Master spreadsheet synchronization pending. Next: ACC then scoped implementation and verification.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-005
+
+**Project/topic:** R04 compact Publisher toolbar implementation following user continuation. APS v0.3.210, source committed and readback verified on main: `a43f38bc6ce9c226539b0ffaff83a50b0f254a56`. Directory connection indicator, platform icons, direct local filters, compact selection menu. All provider view explicitly partial; existing publication safety boundaries retained. Source checks 5/5; not runtime/browser QA. Vercel auto-deploy false verified. No runtime backup or extra database operations performed. Master spreadsheet pending. Next: generated syntax and runtime visual/interaction regression, reconcile any defects before QA PASS.
