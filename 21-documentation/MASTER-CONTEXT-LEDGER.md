@@ -319,3 +319,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-001
 
 **Project/topic:** Publisher detail modal parity and icon-only platform cells. APS v0.3.213 main `016d0026ce9c67fb2d0208b3c63f35271acedadf`. Known platform icons separated by subtle dividers with accessible labels; shared modal shell, media-left/detail-right and responsive stacking; distinct stage actions and ACC card design retained. Generated classic inline scripts syntax 19/19 PASS, browser interaction/player QA pending. No deployment, data backup or new cloud operations. Master spreadsheet synchronization pending. Next verify actual local modal layouts and interactions.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-002
+
+**Project/topic:** Publisher v0.3.213 visual discussion and regression audit. User reports untidy layout; further source edits HOLD. Isolated assertion harness 16/18, metadata projection defect identified, overlapping style rules require review; browser QA not performed. Preserve approved card hierarchy; alternative stacked preview/modal layout REVIEW. Detailed checkpoint: `8c77d54249fb43530f7604041261824f7291ebf8`. No app code, release, deployment or runtime backup. Latest screenshot pixels not accessible in audit; Master spreadsheet pending. Next: design ACC before scoped fixes and runtime validation.
