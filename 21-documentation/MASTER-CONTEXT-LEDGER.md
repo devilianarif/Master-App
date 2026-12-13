@@ -399,3 +399,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-LOADMORE-001
 
 **Project/topic:** R21 Load More chevron alignment, APS v0.3.227 main `5413862020f047fbae5665ccbcdd60d63b791ce3`. Font-independent CSS chevron; pagination and modal ACC/LOCK unchanged. Generated syntax 19/19 and isolated regression 32/32 PASS; visual QA pending. No deployment or database changes. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-STATUS-DIRECT-001
+
+**Project/topic:** R22 direct header status shortcuts, APS v0.3.228 main `c7a7fb12cf35584350c1e841d11d7190de15f83e`. Removed intermediate status dialog; existing platform login, source editor, media directory, Connection and guarded refresh routes reused. Actual consent and busy guards preserved. Source R18 LOCK and queue R20 unchanged. Generated syntax 19/19 and isolated regression assertions 33/33 PASS. Browser interaction QA and Master spreadsheet pending. No deployment or actual DB operations.
