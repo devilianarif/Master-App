@@ -409,3 +409,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-STATUS-DIRECT-002
 
 **Project/topic:** R23 direct existing account detail, APS v0.3.229 main `4793e4c4da6e74063ff78dfca59d8f581b15ce01`. Header shortcuts reuse Connection account detail: one existing scoped account opens detail, multiple accounts open platform-scoped chooser, none opens login. Shortcut return closes on originating page; explicit consent, normal Connection chooser and delete confirmation preserved. Source R18 LOCK and queue R20 unchanged. Generated syntax 19/19, two modified host modules parsed with imports/exports stripped, isolated assertions 34/34 PASS including six dispatch cases. Browser OAuth/visual QA and Master spreadsheet pending. No deployment or actual permission/data changes.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISH-CACHE-001
+
+**Project/topic:** R24 Publish display cache and compact detail, APS v0.3.230 main `4b67bb8e9229f582c531543544caa546a75f0668`. Owner/station/channel-scoped local inventory and visited video metadata, bounded storage, cleanup on logout, no comment contents or tokens, no use as authorization/admission evidence. Cache retained while refresh is pending or unsuccessful; provisional orientation hints; flat Publish fields, compact media and header status. Generated syntax 19/19, host module parse 1/1, isolated assertions 35/35, cache fixtures 7/7 PASS. Cold cache requires successful initial reading, image bytes not cached by this patch, background refresh may defer during active inventory sync; browser/offline/player and no-flicker QA pending. Source R18 LOCK, queue R20 retained. No deployment, cloud writes or additional polling. Master spreadsheet pending.
