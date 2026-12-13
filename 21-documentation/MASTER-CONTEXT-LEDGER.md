@@ -454,3 +454,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-CDS-20261213-TK-CHARACTER-024
 
 **Project/topic:** Project-owned reference media registry, native project snapshot integration and portable media validation. Source committed and readback verified; 29 isolated registry/transform/portable fixture checks passed. Existing Master App Memori updated and verified. Browser storage and actual backup/recovery, user-facing controls, scene provider path pending. No user media imported, runtime backup or deployment. Next: scene reference preflight and selection integration.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-SCENE-025
+
+**Project/topic:** Local scene and thumbnail reference preflight; compact selection inside existing Prompt panel. Source committed and readback verified; 19 isolated fixture/transform checks passed. Existing Master App Memori synchronized and verified. Actual browser and generation provider not tested; provider HOLD unchanged. No media import, runtime backup or deployment. Next: compact cast creation/import/approval and local scene intake validation.
