@@ -369,3 +369,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-011
 
 **Project/topic:** User screenshot review and Publisher R15. APS v0.3.221 main `d4e5b6092da2b8f959636f51381cf0c09a8e8bc0`. Antrean accepted/protected; source modal centered and compact; Publish orientation uses verified dimensions, confirmed ID Sheet hints and provisional Shorts hint/manual preview; small playback area temporarily expands. Status shortcuts reuse existing social manager, Sheet editor and directory manager, with explicit clicks; aggregate Publisher status includes other social platforms. Generated classic syntax 19/19 PASS, isolated assertions 26/26 PASS. Browser visual, shortcut routing and player QA pending. No deployment, data/schedule change, new cloud operations or local backup. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-012
+
+**Project/topic:** R16 compact Daftar Konten modal, user approved after screenshot feedback. APS v0.3.222 main `adcdb5f4ef9857be327b3d295f49bb5b22f300df`, based on current v0.3.221. Source-only CSS: portrait cap 324px, landscape stacked cap 165px each, inline labels for full-width title/topic, caption 104–140px default, compact spacing. Prior Antrean/Publish and all data/permission behavior retained. Generated syntax 19/19 and isolated assertion harness 27/27 PASS; actual localhost visual QA pending. No deployment or local backup; Master spreadsheet pending.
