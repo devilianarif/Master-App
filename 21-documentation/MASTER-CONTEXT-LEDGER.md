@@ -374,3 +374,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-012
 
 **Project/topic:** R16 compact Daftar Konten modal, user approved after screenshot feedback. APS v0.3.222 main `adcdb5f4ef9857be327b3d295f49bb5b22f300df`, based on current v0.3.221. Source-only CSS: portrait cap 324px, landscape stacked cap 165px each, inline labels for full-width title/topic, caption 104–140px default, compact spacing. Prior Antrean/Publish and all data/permission behavior retained. Generated syntax 19/19 and isolated assertion harness 27/27 PASS; actual localhost visual QA pending. No deployment or local backup; Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-013
+
+**Project/topic:** R17 source modal metadata status moved to header immediately before close, caption shortened and bounded, detail panel aligned toward preview. APS v0.3.223 main `19e0b645e0cfb6d37bf2aa8866d5558620d54d38`. Cached metadata retains actual asynchronous status updates and close cleanup. Source-only layout; Antrean/Publish, permissions and data behavior retained. Generated syntax 19/19 and isolated assertion harness 28/28 PASS; actual browser alignment pending. No deployment, runtime backup or new database operations. Master spreadsheet pending.
