@@ -474,3 +474,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-CDS-20261213-TK-THUMBNAIL-028
 
 **Project/topic:** Local thumbnail brief, title/style/ratio alignment and separate headline composition. Source committed and readback verified; 19 isolated fixture/transform checks passed. Existing Master App Memori synchronized and verified. Actual Canvas/DOM, native runtime and visual QA pending; no automatic replacement, media import, provider action, runtime backup or deployment. Next: local audio and director/FX render path audit.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-AUDIO-029
+
+**Workflow rule:** Every work stage must append to the existing per-app Master App Memori and verify readback; GitHub checkpoints complement, not replace, the detailed memory. Preserve previous decisions and record actual results, limitations and next action.
+
+**Project/topic:** Verified reusable music candidate matching, stable ranking, stale import guard and mixer attack timing. Source committed and readback verified; E24 32 isolated fixture/transform assertions passed. Existing Master App Memori synchronized and verified, including the mandatory checkpoint rule. Real browser/audio mix and composition binding remain pending. No media changes, runtime backup, provider call or deployment. Next: local audio composition binding and mix QA.
