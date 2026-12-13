@@ -349,3 +349,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-007
 
 **Project/topic:** Publisher compact modal height and flexible caption R12. APS v0.3.218 main `9e11d0aa4eb07cd176efdbf43d29c9fe7fb7cca8`. Antrean/Publish top alignment, stretch right details, caption grows into available height with bounded scroll; existing paired fields, preview aspect, locks and Daftar Konten reference protected. Generated classic script syntax 19/19 PASS; isolated assertions 23/23 PASS. Browser visual/player QA pending; no deployment, runtime backup, new DB operations or schedule changes. Master spreadsheet pending. Next verify actual portrait/landscape and long caption layout on localhost.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-008
+
+**Project/topic:** R12 accepted as reference; adaptive compact Publisher modals R13. APS v0.3.219 main `b6dabc5529c6d5779da43b39d433e0a125ea3e66`. Shared portrait/square side-by-side, landscape stacked previews, actual dimensions update orientation; unknown ratio provisional. Caption flexible and existing stage controls/locks preserved. Generated syntax 19/19, isolated assertions 24/24, generated orientation helper 6/6 PASS. Browser visual/player geometry QA pending; small preview may require external playback. No deployment, local backup, new cloud operations or schedule edits. Master spreadsheet pending. Next verify all three modal types in portrait/landscape at actual local viewport.
