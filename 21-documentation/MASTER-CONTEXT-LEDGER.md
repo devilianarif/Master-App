@@ -279,3 +279,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-003
 
 **Project/topic:** Publisher toolbar R03 usability audit and menu design. Baseline v0.3.209; REVIEW, implementation HOLD. Keep frequent controls visible; consolidate secondary filters and existing sorting in a Filter menu; use a separate contextual selection action menu. Preserve source-first controls, existing selection eligibility and limits, confirmation, prior removals and platform capability boundaries. No UI code change, runtime QA, cloud operation or release. Detailed checkpoint in APS main: `b386551386613717700ab594d7b6c8341f4df766`. Next: ACC scoped R03, then implementation and validation. Master spreadsheet synchronization pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-004
+
+**Project/topic:** Publisher toolbar R04 minimalist correction. User requests a single Media Directory button with connection indication, compact platform icons, and removal of redundant Filter menu. Proposed direct essential filters and selection controls only, preserving capability boundaries and prior decisions. REVIEW, implementation HOLD, baseline v0.3.209. Detailed APS checkpoint: `c30053e98271f99a2daabb19c3827652dab8cf74`. No UI code, release, runtime QA or data backup; Master spreadsheet synchronization pending. Next: ACC then scoped implementation and verification.
