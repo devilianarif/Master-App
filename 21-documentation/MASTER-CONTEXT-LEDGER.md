@@ -379,3 +379,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-013
 
 **Project/topic:** R17 source modal metadata status moved to header immediately before close, caption shortened and bounded, detail panel aligned toward preview. APS v0.3.223 main `19e0b645e0cfb6d37bf2aa8866d5558620d54d38`. Cached metadata retains actual asynchronous status updates and close cleanup. Source-only layout; Antrean/Publish, permissions and data behavior retained. Generated syntax 19/19 and isolated assertion harness 28/28 PASS; actual browser alignment pending. No deployment, runtime backup or new database operations. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-014
+
+**Project/topic:** R18 flat source detail form, topic beside title, larger bounded caption. APS v0.3.224 main `b5eaad07197fe30ee97e88770a24dce674545a8b`. Topic reflects live/cached metadata and is cleaned up on close; fallback preserved. Individual form wrapper backgrounds/borders removed, preview caps unchanged, caption expanded. Antrean/Publish and data behavior unchanged. Generated syntax 19/19 and isolated assertions 29/29 PASS; actual browser visual QA pending. No deploy, backup or new database operations. Master spreadsheet pending.
