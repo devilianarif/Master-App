@@ -289,3 +289,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-005
 
 **Project/topic:** R04 compact Publisher toolbar implementation following user continuation. APS v0.3.210, source committed and readback verified on main: `a43f38bc6ce9c226539b0ffaff83a50b0f254a56`. Directory connection indicator, platform icons, direct local filters, compact selection menu. All provider view explicitly partial; existing publication safety boundaries retained. Source checks 5/5; not runtime/browser QA. Vercel auto-deploy false verified. No runtime backup or extra database operations performed. Master spreadsheet pending. Next: generated syntax and runtime visual/interaction regression, reconcile any defects before QA PASS.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-002
+
+**Project/topic:** Publisher List/Grid design review. Candidate v0.3.211 source commit `813d0c2527f823225cbd56ac0891a2c53c4dc011` preceded user's instruction to discuss first. Design REVIEW, further UI implementation HOLD; not visual ACC. Preserve candidate history and R04 toolbar. Proposed shared card hierarchy, thumbnail fit and stage-specific controls. Detailed project checkpoint: `24cef4b4b7744400e574218209d7b66fa8daf87a`. No further application code changes, runtime QA, data backup or release; Master spreadsheet pending. Next: design discussion and explicit ACC before implementation reconciliation.
