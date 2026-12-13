@@ -481,3 +481,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 **Workflow rule:** Every work stage must append to the existing per-app Master App Memori and verify readback; GitHub checkpoints complement, not replace, the detailed memory. Preserve previous decisions and record actual results, limitations and next action.
 
 **Project/topic:** Verified reusable music candidate matching, stable ranking, stale import guard and mixer attack timing. Source committed and readback verified; E24 32 isolated fixture/transform assertions passed. Existing Master App Memori synchronized and verified, including the mandatory checkpoint rule. Real browser/audio mix and composition binding remain pending. No media changes, runtime backup, provider call or deployment. Next: local audio composition binding and mix QA.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-AUDIO-BIND-030
+
+**Workflow clarification:** Master App is the native Google Sheets tab Memori; this repository is only a supplementary technical ledger.
+
+**Project/topic:** Native project music volume/duck binding to the existing composition mixer, missing-asset and stale-mix guards, explicit manual override and provenance. Source committed and readback verified; 21 isolated fixture/transform checks passed. Native Master App Memori synchronized and verified. Real audio/browser/render QA pending; no user media changes, runtime backup, provider action or deployment. Next: PCM mixer regression, SFX/ambience timeline and Director/FX integration.
