@@ -339,3 +339,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-005
 
 **Project/topic:** Antrean/Publish modal compact alignment with Daftar Konten reference. APS v0.3.216 main `e70ced026d0acd689c612614212a076ed478cae6`. Queue title in right detail pane, visibility/date/time aligned, compact accessible media icons retaining existing handlers and locks; Publish title and schedule grouping refined; Daftar Konten and Analytics protected. Generated classic script syntax 19/19 PASS; isolated regression harness 21/21 PASS. Browser visual/player/interaction QA pending. No deployment, runtime backup or new DB operations. Master spreadsheet pending. Next verify local modal density and narrow layouts.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-006
+
+**Project/topic:** Publisher detail modal balance R11. APS v0.3.217 main `6677046108805c1259dc257b58b7aed358ffe704`. Equal desktop panel widths, single paired-field grid in queue, date/time adjacent, native-ratio preview, compact Publish details. Daftar Konten reference and prior card/toolbar decisions protected. Generated classic script syntax 19/19 PASS; isolated assertions 22/22 PASS. Browser visual/player QA pending; no deployment, runtime backup, new DB operations or schedule changes. Master spreadsheet pending. Next verify actual local layout.
