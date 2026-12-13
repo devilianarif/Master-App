@@ -469,3 +469,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-CDS-20261213-TK-QA-027
 
 **Project/topic:** Raw runtime assembly and two-layout fixture compile audit, scene context binding and expanded native regression guards. Source committed and readback verified; raw assembly byte count matched, 67 raw scripts parsed, Full 100 and Panel 98 fixture scripts parsed without errors, cast suite 33 isolated assertions passed. Existing Master App Memori synchronized and verified. Native SHA/compile and browser/storage QA remain pending. No user media changes, runtime backup, deployment or provider action. Next: native QA and local thumbnail pipeline.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-THUMBNAIL-028
+
+**Project/topic:** Local thumbnail brief, title/style/ratio alignment and separate headline composition. Source committed and readback verified; 19 isolated fixture/transform checks passed. Existing Master App Memori synchronized and verified. Actual Canvas/DOM, native runtime and visual QA pending; no automatic replacement, media import, provider action, runtime backup or deployment. Next: local audio and director/FX render path audit.
