@@ -429,3 +429,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISH-MEDIA-002
 
 **Project/topic:** R29 compact automatic Publish orientation and consolidated cache status, APS v0.3.235 main `379f75d945b6320cd496039f7087676828614b33`. User rejects manual orientation switch and verbose cache text. Prefer existing video ratio, then scoped Sheet exact ID or unique normalized title with playlist/account checks where available; Short/Long metadata and Shorts hint provisional, display only. Removed manual switch, compacted portrait to max 324px and stacked landscape to max 165px per preview; player expansion retained. Cache notice moved to Status with tooltip; no additional reads. Source R18 ACC/LOCK and queue R20 unchanged. Generated syntax 19/19 and isolated regression assertions 40/40 PASS. Real Sheet coverage and browser geometry/player QA pending. No deployment or provider mutations. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-INTEGRATION-020
+
+**Project/topic:** Faceless production-engine continuity and context synchronization. Project checkpoint recorded in the authorized private repository; existing Master App Memori record updated in place and readback verified. Earlier decisions/history retained; no schema change. Conversation capture PARTIAL; original reference implementation and real end-to-end parity remain unverified. Next: scoped character/reference, image, audio and render validation. No app deployment or runtime-data backup in this checkpoint.
