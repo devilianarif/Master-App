@@ -364,3 +364,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-010
 
 **Project/topic:** Portrait/landscape modal re-audit. Browser read-only context shows localhost v0.3.215 and reload button while main is v0.3.220. Syntax 19/19, isolated assertions 25/25, orientation helper 6/6 PASS. Source-based YouTube compact player minimum geometry risk identified; actual latest visual QA blocked by stale tab. Project checkpoint: `3fec7beecfd03c373e9311a6620f9902c0da9d81`. No app source edits, version bump, deployment or runtime backup. Next refresh local to current version, verify six modal combinations and media actions; Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-011
+
+**Project/topic:** User screenshot review and Publisher R15. APS v0.3.221 main `d4e5b6092da2b8f959636f51381cf0c09a8e8bc0`. Antrean accepted/protected; source modal centered and compact; Publish orientation uses verified dimensions, confirmed ID Sheet hints and provisional Shorts hint/manual preview; small playback area temporarily expands. Status shortcuts reuse existing social manager, Sheet editor and directory manager, with explicit clicks; aggregate Publisher status includes other social platforms. Generated classic syntax 19/19 PASS, isolated assertions 26/26 PASS. Browser visual, shortcut routing and player QA pending. No deployment, data/schedule change, new cloud operations or local backup. Master spreadsheet pending.
