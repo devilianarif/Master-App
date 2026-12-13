@@ -359,3 +359,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-009
 
 **Project/topic:** Adaptive Publisher media control visibility R14. APS v0.3.220 main `0986ae2e76e394d65a7ced7cc239e2fb18a214b5`. Editable queue Auto/Manual/Frame icon controls moved into preview headers, outside clipped stage, with disabled lock and accessible labels retained. R13 orientation/R12 caption protected; no new editing permissions for read-only views. Generated syntax 19/19 and isolated assertions 25/25 PASS. Actual missing-control symptom not reproduced in browser; visual and interaction QA pending. No deployment, data changes or runtime backup. Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-010
+
+**Project/topic:** Portrait/landscape modal re-audit. Browser read-only context shows localhost v0.3.215 and reload button while main is v0.3.220. Syntax 19/19, isolated assertions 25/25, orientation helper 6/6 PASS. Source-based YouTube compact player minimum geometry risk identified; actual latest visual QA blocked by stale tab. Project checkpoint: `3fec7beecfd03c373e9311a6620f9902c0da9d81`. No app source edits, version bump, deployment or runtime backup. Next refresh local to current version, verify six modal combinations and media actions; Master spreadsheet pending.
