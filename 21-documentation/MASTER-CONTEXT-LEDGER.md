@@ -304,3 +304,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-004
 
 **Project/topic:** Publisher card R03 refinement: subtle list column separators, recognizable full platform labels, clearer adaptive horizontal landscape/portrait grid, native aspect ratios and no redundant card action buttons. REVIEW; implementation HOLD, candidate v0.3.211 unchanged. Project checkpoint: `9ec64929c55b7ad8a058e9377a7a0e2b07f474ed`. No source change, runtime QA, backup or deployment. Next: review R03 before ACC; Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-005
+
+**Project/topic:** Publisher card R04 compact thumbnail correction. Reduced proposed preview and card dimensions, preserving original media ratios, horizontal grid details and R03 list hierarchy. REVIEW, implementation HOLD, candidate v0.3.211 unchanged. Project checkpoint: `8b6e76195605584a137597cbf829f2193f90ad9e`. No source change or runtime QA; Master spreadsheet pending.
