@@ -294,3 +294,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-002
 
 **Project/topic:** Publisher List/Grid design review. Candidate v0.3.211 source commit `813d0c2527f823225cbd56ac0891a2c53c4dc011` preceded user's instruction to discuss first. Design REVIEW, further UI implementation HOLD; not visual ACC. Preserve candidate history and R04 toolbar. Proposed shared card hierarchy, thumbnail fit and stage-specific controls. Detailed project checkpoint: `24cef4b4b7744400e574218209d7b66fa8daf87a`. No further application code changes, runtime QA, data backup or release; Master spreadsheet pending. Next: design discussion and explicit ACC before implementation reconciliation.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-003
+
+**Project/topic:** Publisher List/Grid R02 design correction. Preserve intrinsic thumbnail ratios; list uses independent right-side metadata columns; grid becomes horizontal media-left/detail-right cards. Inline card buttons removed from proposal while actions remain accessible in detail/batch workflow. Candidate v0.3.211 not approved; REVIEW, implementation HOLD. Detailed checkpoint: `ebaa7449f842aed65dc872fd872335e96a5ce6e9`. No source changes, runtime QA, release or data backup. Master spreadsheet pending. Next: review R02, explicit ACC before reconciliation.
