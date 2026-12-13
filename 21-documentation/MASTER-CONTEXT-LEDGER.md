@@ -274,3 +274,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-002
 
 **Project/topic:** Publisher toolbar R02; user correction: source-specific controls precede view toggle; prioritize essential controls and efficiency. REVIEW, implementation HOLD. Proposal: single selection menu, conditional selection count, shared view/search/filter hierarchy, no redundant permanent sorting control. Retain stage-specific source controls and prior removals. No UI change, release, database write or runtime QA. Detailed project checkpoint: `c9a60c8548592c66cd4d901e693e607dd7e2adc3`. Next: review R02 and implement only after ACC. Master spreadsheet synchronization remains pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-003
+
+**Project/topic:** Publisher toolbar R03 usability audit and menu design. Baseline v0.3.209; REVIEW, implementation HOLD. Keep frequent controls visible; consolidate secondary filters and existing sorting in a Filter menu; use a separate contextual selection action menu. Preserve source-first controls, existing selection eligibility and limits, confirmation, prior removals and platform capability boundaries. No UI code change, runtime QA, cloud operation or release. Detailed checkpoint in APS main: `b386551386613717700ab594d7b6c8341f4df766`. Next: ACC scoped R03, then implementation and validation. Master spreadsheet synchronization pending.
