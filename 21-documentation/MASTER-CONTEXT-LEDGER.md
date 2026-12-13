@@ -404,3 +404,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-STATUS-DIRECT-001
 
 **Project/topic:** R22 direct header status shortcuts, APS v0.3.228 main `c7a7fb12cf35584350c1e841d11d7190de15f83e`. Removed intermediate status dialog; existing platform login, source editor, media directory, Connection and guarded refresh routes reused. Actual consent and busy guards preserved. Source R18 LOCK and queue R20 unchanged. Generated syntax 19/19 and isolated regression assertions 33/33 PASS. Browser interaction QA and Master spreadsheet pending. No deployment or actual DB operations.
+
+
+## 2026-12-13 — CTX-APS-20261213-STATUS-DIRECT-002
+
+**Project/topic:** R23 direct existing account detail, APS v0.3.229 main `4793e4c4da6e74063ff78dfca59d8f581b15ce01`. Header shortcuts reuse Connection account detail: one existing scoped account opens detail, multiple accounts open platform-scoped chooser, none opens login. Shortcut return closes on originating page; explicit consent, normal Connection chooser and delete confirmation preserved. Source R18 LOCK and queue R20 unchanged. Generated syntax 19/19, two modified host modules parsed with imports/exports stripped, isolated assertions 34/34 PASS including six dispatch cases. Browser OAuth/visual QA and Master spreadsheet pending. No deployment or actual permission/data changes.
