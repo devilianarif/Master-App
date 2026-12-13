@@ -269,3 +269,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Keep stage-specific controls and distinguish available integrations from proposed features. Preserve prior approved removal of redundant source toolbar controls.
 - Next: review proposal, approve scoped implementation, validate actual panel widths and source/cache behavior.
 - Detailed project checkpoint committed to authorized APS repository main: `47a62393bbbe68bd689c726fd5db5565b0aeccb2`. No UI change, runtime QA, data backup or release in this discussion. Vercel HOLD.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-TOOLBAR-002
+
+**Project/topic:** Publisher toolbar R02; user correction: source-specific controls precede view toggle; prioritize essential controls and efficiency. REVIEW, implementation HOLD. Proposal: single selection menu, conditional selection count, shared view/search/filter hierarchy, no redundant permanent sorting control. Retain stage-specific source controls and prior removals. No UI change, release, database write or runtime QA. Detailed project checkpoint: `c9a60c8548592c66cd4d901e693e607dd7e2adc3`. Next: review R02 and implement only after ACC. Master spreadsheet synchronization remains pending.
