@@ -329,3 +329,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-003
 
 **Project/topic:** Approved compact Publisher card and modal refinement. APS v0.3.214 main `df05431526b91318dcb1a5e65eb85b5227ed1065`. Fixed live card metadata projection and reconciliation, compact native-ratio cards, aligned metadata and stacked left modal media with right details. Prior toolbar and safety retained. Generated classic script syntax 19/19 PASS; isolated assertion harness 20/20 PASS (not native Node or browser tests). Legacy CSS consolidation and browser visual/player QA pending. No deployment, runtime backup or new cloud operations. Master spreadsheet pending. Next verify local full/panel and modal actions.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-004
+
+**Project/topic:** Restore previous Daftar Konten modal as visual reference following user rejection of stacked previews. APS v0.3.215 main `b098d505b42c4992a76f7e12b6bba81f72389c28`. Restored v0.3.213 modal CSS, removed R08 modal-only stacked and 220px cap rules, aligned queue/publish preview pair with reference; preserved card/metadata fixes and narrow responsive fallback. No script behavior or cloud changes. Generated classic scripts syntax 19/19 and isolated assertion harness 20/20 PASS. Browser visual/player QA and Master spreadsheet pending; no deployment or runtime backup. Next: confirm actual local modal visual before further changes.
