@@ -309,3 +309,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-005
 
 **Project/topic:** Publisher card R04 compact thumbnail correction. Reduced proposed preview and card dimensions, preserving original media ratios, horizontal grid details and R03 list hierarchy. REVIEW, implementation HOLD, candidate v0.3.211 unchanged. Project checkpoint: `8b6e76195605584a137597cbf829f2193f90ad9e`. No source change or runtime QA; Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-CARD-006 — ACC
+
+**Project/topic:** Publisher List R03 / Grid R04 design ACC and implementation. APS v0.3.212 on main, commit `b8f52c9e6bb5d8db75ae6662792cabb2e1d192f7`. Native-ratio compact horizontal previews, separate list metadata with separators, full platform names/icons, modal-only row actions, R04 toolbar retained. Generated syntax verified for 19 classic inline scripts; browser visual and interaction QA pending. No deployment, runtime backup or additional cloud filtering operations. Master spreadsheet pending. Next: verify live full/panel layouts, aspect ratios, selection and modal action paths before runtime QA PASS.
