@@ -324,3 +324,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-002
 
 **Project/topic:** Publisher v0.3.213 visual discussion and regression audit. User reports untidy layout; further source edits HOLD. Isolated assertion harness 16/18, metadata projection defect identified, overlapping style rules require review; browser QA not performed. Preserve approved card hierarchy; alternative stacked preview/modal layout REVIEW. Detailed checkpoint: `8c77d54249fb43530f7604041261824f7291ebf8`. No app code, release, deployment or runtime backup. Latest screenshot pixels not accessible in audit; Master spreadsheet pending. Next: design ACC before scoped fixes and runtime validation.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-003
+
+**Project/topic:** Approved compact Publisher card and modal refinement. APS v0.3.214 main `df05431526b91318dcb1a5e65eb85b5227ed1065`. Fixed live card metadata projection and reconciliation, compact native-ratio cards, aligned metadata and stacked left modal media with right details. Prior toolbar and safety retained. Generated classic script syntax 19/19 PASS; isolated assertion harness 20/20 PASS (not native Node or browser tests). Legacy CSS consolidation and browser visual/player QA pending. No deployment, runtime backup or new cloud operations. Master spreadsheet pending. Next verify local full/panel and modal actions.
