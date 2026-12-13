@@ -394,3 +394,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-016
 
 **Project/topic:** R20 Antrean detail refinements, APS v0.3.226 main `6527219077715dd9a5e1a31522033974c0df11de`. Daftar Konten R18 remains ACC/LOCK. Queue topic beside header sourced from stored plan or unique matching source cache; centered media headings and media icons below preview; native time picker on field click with fallback; release action separated left, existing confirmation retained. Source modal unchanged; validation and Publish read-only behavior preserved. Generated syntax 19/19, isolated assertions 31/31, topic helper cases 6/6 PASS. Browser visual/interaction QA pending; no deployment or new database operations; Master spreadsheet pending.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-LOADMORE-001
+
+**Project/topic:** R21 Load More chevron alignment, APS v0.3.227 main `5413862020f047fbae5665ccbcdd60d63b791ce3`. Font-independent CSS chevron; pagination and modal ACC/LOCK unchanged. Generated syntax 19/19 and isolated regression 32/32 PASS; visual QA pending. No deployment or database changes. Master spreadsheet pending.
