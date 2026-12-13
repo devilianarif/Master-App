@@ -449,3 +449,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-CDS-20261213-TK-CHARACTER-023
 
 **Project/topic:** Local character reference asset preparation and portable cast identity repair. Project source committed and readback verified; 23 isolated mock/transform/copy checks passed. Existing Master App Memori updated and verified. Actual image decoding/resizing in browser, durable multi-reference media and provider pipeline pending. No runtime backup or deployment. Next: project-owned reference media persistence and scene preflight.
+
+
+## 2026-12-13 — CTX-CDS-20261213-TK-CHARACTER-024
+
+**Project/topic:** Project-owned reference media registry, native project snapshot integration and portable media validation. Source committed and readback verified; 29 isolated registry/transform/portable fixture checks passed. Existing Master App Memori updated and verified. Browser storage and actual backup/recovery, user-facing controls, scene provider path pending. No user media imported, runtime backup or deployment. Next: scene reference preflight and selection integration.
