@@ -334,3 +334,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-004
 
 **Project/topic:** Restore previous Daftar Konten modal as visual reference following user rejection of stacked previews. APS v0.3.215 main `b098d505b42c4992a76f7e12b6bba81f72389c28`. Restored v0.3.213 modal CSS, removed R08 modal-only stacked and 220px cap rules, aligned queue/publish preview pair with reference; preserved card/metadata fixes and narrow responsive fallback. No script behavior or cloud changes. Generated classic scripts syntax 19/19 and isolated assertion harness 20/20 PASS. Browser visual/player QA and Master spreadsheet pending; no deployment or runtime backup. Next: confirm actual local modal visual before further changes.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-005
+
+**Project/topic:** Antrean/Publish modal compact alignment with Daftar Konten reference. APS v0.3.216 main `e70ced026d0acd689c612614212a076ed478cae6`. Queue title in right detail pane, visibility/date/time aligned, compact accessible media icons retaining existing handlers and locks; Publish title and schedule grouping refined; Daftar Konten and Analytics protected. Generated classic script syntax 19/19 PASS; isolated regression harness 21/21 PASS. Browser visual/player/interaction QA pending. No deployment, runtime backup or new DB operations. Master spreadsheet pending. Next verify local modal density and narrow layouts.
