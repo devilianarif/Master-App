@@ -354,3 +354,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-008
 
 **Project/topic:** R12 accepted as reference; adaptive compact Publisher modals R13. APS v0.3.219 main `b6dabc5529c6d5779da43b39d433e0a125ea3e66`. Shared portrait/square side-by-side, landscape stacked previews, actual dimensions update orientation; unknown ratio provisional. Caption flexible and existing stage controls/locks preserved. Generated syntax 19/19, isolated assertions 24/24, generated orientation helper 6/6 PASS. Browser visual/player geometry QA pending; small preview may require external playback. No deployment, local backup, new cloud operations or schedule edits. Master spreadsheet pending. Next verify all three modal types in portrait/landscape at actual local viewport.
+
+
+## 2026-12-13 — CTX-APS-20261213-PUBLISHER-MODAL-009
+
+**Project/topic:** Adaptive Publisher media control visibility R14. APS v0.3.220 main `0986ae2e76e394d65a7ced7cc239e2fb18a214b5`. Editable queue Auto/Manual/Frame icon controls moved into preview headers, outside clipped stage, with disabled lock and accessible labels retained. R13 orientation/R12 caption protected; no new editing permissions for read-only views. Generated syntax 19/19 and isolated assertions 25/25 PASS. Actual missing-control symptom not reproduced in browser; visual and interaction QA pending. No deployment, data changes or runtime backup. Master spreadsheet pending.
