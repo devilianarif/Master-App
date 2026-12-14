@@ -501,3 +501,9 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Story Writer R472 / 10.1.49: theme-adaptive browser favicon and full Relation command toolbar restored; adaptive upper-left placement retained. Main only.
 - Scoped updater checkpoint-path compatibility corrected; existing clients require one clean manual fast-forward and restart. Existing automatic 20-second checks retained.
 - Source/readback and script parsing passed; browser/local QA pending. Detailed record in private project checkpoint. No runtime backup or user-data changes claimed.
+
+
+## 2026-12-14 — CTX-SW-20261214-R473
+
+- Story Writer R473 / 10.1.50: primary toolbar simplified by moving Properties, Focus and View & Settings into existing menu. Prior adaptive placement and theme icon retained.
+- Legacy TSX diagnostic startup documented; no new route or port. Source/readback and syntax checks passed; visual/runtime QA pending. Private project checkpoint recorded. No runtime backup claimed.
