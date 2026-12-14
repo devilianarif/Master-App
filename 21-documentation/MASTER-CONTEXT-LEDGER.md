@@ -507,3 +507,9 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 - Story Writer R473 / 10.1.50: primary toolbar simplified by moving Properties, Focus and View & Settings into existing menu. Prior adaptive placement and theme icon retained.
 - Legacy TSX diagnostic startup documented; no new route or port. Source/readback and syntax checks passed; visual/runtime QA pending. Private project checkpoint recorded. No runtime backup claimed.
+
+
+## 2026-12-14 — CTX-SW-20261214-R474
+
+- Story Writer R474 / 10.1.51: unified right-side Minimap, Legend and Properties with icon-only reopen controls. Existing theme and primary toolbar preserved; main only.
+- Source/readback and script syntax passed; browser visual/runtime QA pending. Private checkpoint recorded. No runtime backup claimed.
