@@ -520,3 +520,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - R475: Minimap overflow trigger and dropdown hidden/removed from visible navigation; former menu-only controls are not certified accessible. Right dock and zoom retained.
 - R476 / 10.1.53: same-port HTML default and on-demand Legacy TSX at /legacy/, alias /legcy. Main-only. No source migration or second server.
 - Isolated HTTP fixture tests 3/3 PASS using verified helper blob; real TSX build/browser pending. One clean runtime bootstrap required; no runtime backup claimed. Private checkpoints recorded.
+
+
+## 2026-12-14 — CTX-CDS-20261214-R165-R167-PRODUCTION-EXPANSION
+
+- Private CDS main: expanded local production presets, optional transparent dynamic overlay, compact script planning and role-aware metadata; rolling recovery uses existing local storage and preserves before/after records. Existing approved app identity, layout baseline, visual catalog and locked connector preserved.
+- Source changes and private checkpoints verified; isolated fixture checks passed in declared scope. Native CI reported failure with unavailable logs; subsequent fixture compatibility corrections committed, release/native/browser acceptance still open. Public application version not promoted. No provider dispatch, deployment, or actual user-data backup claimed.
+- Detailed private audit records remaining local overlay/motion/audio and provider capability gates. Native Master App Sheet read quota limited, so private Memori sync not claimed. Next: resolve native compile/CI and finish remaining authorized feature scope.
