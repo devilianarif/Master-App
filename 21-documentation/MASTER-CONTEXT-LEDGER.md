@@ -494,3 +494,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 - Story Writer: approved upper-left canvas toolbar restored, adaptive clearance preserved. R471 / 10.1.48 on main. Prior centered position superseded.
 - Private project checkpoint recorded; source/readback checks passed. Local runtime and visual QA pending; no runtime backup claimed. Next: local update and verify adaptive positioning.
+
+
+## 2026-12-14 — CTX-SW-20261214-R472
+
+- Story Writer R472 / 10.1.49: theme-adaptive browser favicon and full Relation command toolbar restored; adaptive upper-left placement retained. Main only.
+- Scoped updater checkpoint-path compatibility corrected; existing clients require one clean manual fast-forward and restart. Existing automatic 20-second checks retained.
+- Source/readback and script parsing passed; browser/local QA pending. Detailed record in private project checkpoint. No runtime backup or user-data changes claimed.
