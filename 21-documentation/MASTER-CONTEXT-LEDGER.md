@@ -488,3 +488,9 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 **Workflow clarification:** Master App is the native Google Sheets tab Memori; this repository is only a supplementary technical ledger.
 
 **Project/topic:** Native project music volume/duck binding to the existing composition mixer, missing-asset and stale-mix guards, explicit manual override and provenance. Source committed and readback verified; 21 isolated fixture/transform checks passed. Native Master App Memori synchronized and verified. Real audio/browser/render QA pending; no user media changes, runtime backup, provider action or deployment. Next: PCM mixer regression, SFX/ambience timeline and Director/FX integration.
+
+
+## 2026-12-14 — CTX-SW-20261214-R471
+
+- Story Writer: approved upper-left canvas toolbar restored, adaptive clearance preserved. R471 / 10.1.48 on main. Prior centered position superseded.
+- Private project checkpoint recorded; source/readback checks passed. Local runtime and visual QA pending; no runtime backup claimed. Next: local update and verify adaptive positioning.
