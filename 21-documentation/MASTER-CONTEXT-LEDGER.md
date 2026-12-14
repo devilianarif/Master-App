@@ -527,3 +527,9 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - Private CDS main: expanded local production presets, optional transparent dynamic overlay, compact script planning and role-aware metadata; rolling recovery uses existing local storage and preserves before/after records. Existing approved app identity, layout baseline, visual catalog and locked connector preserved.
 - Source changes and private checkpoints verified; isolated fixture checks passed in declared scope. Native CI reported failure with unavailable logs; subsequent fixture compatibility corrections committed, release/native/browser acceptance still open. Public application version not promoted. No provider dispatch, deployment, or actual user-data backup claimed.
 - Detailed private audit records remaining local overlay/motion/audio and provider capability gates. Native Master App Sheet read quota limited, so private Memori sync not claimed. Next: resolve native compile/CI and finish remaining authorized feature scope.
+
+
+### 2026-12-14 — CDS R170 checkpoint
+- Main-only source work: production planning, optional local visual/audio layers, rolling local backup, and recovery-transform regression repair.
+- Source checks: 73/73; reduced fixture Desktop 105 / Panel 104 scripts parsed. Native 28-suite execution and browser/project validation remain pending; no release promotion or provider execution claimed.
+- Historical feature reconciliation preserved separate local, partial, provider, HOLD and excluded states; protected decisions unchanged. Detailed checkpoint retained in project repository; Master App Memori row updated and 10/10 cells read back.
