@@ -513,3 +513,10 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 - Story Writer R474 / 10.1.51: unified right-side Minimap, Legend and Properties with icon-only reopen controls. Existing theme and primary toolbar preserved; main only.
 - Source/readback and script syntax passed; browser visual/runtime QA pending. Private checkpoint recorded. No runtime backup claimed.
+
+
+## 2026-12-14 — CTX-SW-20261214-R475 / R476
+
+- R475: Minimap overflow trigger and dropdown hidden/removed from visible navigation; former menu-only controls are not certified accessible. Right dock and zoom retained.
+- R476 / 10.1.53: same-port HTML default and on-demand Legacy TSX at /legacy/, alias /legcy. Main-only. No source migration or second server.
+- Isolated HTTP fixture tests 3/3 PASS using verified helper blob; real TSX build/browser pending. One clean runtime bootstrap required; no runtime backup claimed. Private checkpoints recorded.
