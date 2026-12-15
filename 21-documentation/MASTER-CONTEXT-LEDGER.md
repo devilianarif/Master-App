@@ -586,3 +586,6 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 ## 2026-12-15 — CDS R224 F42/A16 guard audit
 - CTX-CDS-20261215-R224-F42-A16-GUARD-005: saved manual fact approvals revalidated on load, detached copies, failed reapproval invalidates receipt, cancellation guard. Brief input/review reset on project switch, expanded revision signature, HOLD style and candidate guard. 21 A16 + 17 F42 isolated checks passed; 3 combined synthetic scripts parsed. Native storage and browser unverified; SOURCE_PARTIAL. CDS main only, APS HOLD, release HOLD, R228 deferred. No production data or runtime backup writes. Next global UI and R226 partial engine integration.
+
+## 2026-12-15 — CDS R225 global comfort pass
+- CTX-CDS-20261215-R225-GLOBAL-COMFORT-005: Library audit explicit Desktop grid area; category labels, Home actions, Auto result labels, Panel Output badge layout, Studio review focus, Data dropdown alignment/scroll/detail wrap. Data bridge available before initial render. 10 static checks, 3 module syntax checks and 1 injected script parse PASS. Native browser geometry/contrast/full compile pending. CDS main only, APS HOLD, release HOLD, R228 deferred. No production data or runtime backup writes. Next R226 persistence and native QA.
