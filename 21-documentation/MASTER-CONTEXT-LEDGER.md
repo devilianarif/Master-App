@@ -554,3 +554,7 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-15 — CDS R224 D27 thumbnail opening
 - CTX-CDS-20261215-R224-D27-INTRO-001: optional first-800ms visual opening integrated into existing shared composition source. Existing timeline and audio path preserved, local rights/media guards and cleanup added. 22 isolated fixture assertions and injected code syntax verification passed. Fully compiled browser preview, MP4 and audio parity not verified; status partial, release HOLD.
 - CDS only, APS HOLD, R228 deferred. Private source and technical checkpoint remain in project repo. No user data or runtime backup changes. Next: finish remaining parity gaps, responsive polish and native QA.
+
+## 2026-12-15 — CDS R224 A16/A37/A51 source contracts
+- CTX-CDS-20261215-R224-A16-A37-A51-001: guarded human fact review, stable-ID folder planning, and receipt-based visual asset coverage audit. 39 isolated assertions with fixture URL adapter passed; actual native URL parser, UI, filesystem and asset verification pending.
+- 257-ID parity ledger reconciled: 140 source observed, 41 source partial, 1 open gap (A20), 8 provider pending; remaining classifications unchanged. No runtime parity closure. CDS only; APS HOLD; release HOLD; R228 deferred. No production data or backup changes. Next: integrate contracts, native QA and global UI polish.
