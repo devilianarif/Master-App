@@ -589,3 +589,6 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 ## 2026-12-15 — CDS R225 global comfort pass
 - CTX-CDS-20261215-R225-GLOBAL-COMFORT-005: Library audit explicit Desktop grid area; category labels, Home actions, Auto result labels, Panel Output badge layout, Studio review focus, Data dropdown alignment/scroll/detail wrap. Data bridge available before initial render. 10 static checks, 3 module syntax checks and 1 injected script parse PASS. Native browser geometry/contrast/full compile pending. CDS main only, APS HOLD, release HOLD, R228 deferred. No production data or runtime backup writes. Next R226 persistence and native QA.
+
+## 2026-12-15 — CDS R226 atomic backup read
+- CTX-CDS-20261215-R226-BACKUP-ATOMIC-006: Master backup E38 now uses one readonly transaction per database across admitted stores, including projects/meta and jobs/history; missing declared stores included in skipped receipt. 20 isolated mock checks passed (fixture hash, Blob and IndexedDB shims). Not cross-database atomic; native backup/restore unverified. CDS main only, APS HOLD, release HOLD, R228 deferred. No user data or runtime backup writes. Next cache integrity, recovery/readback and native QA.
