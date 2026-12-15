@@ -540,3 +540,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - CDS: immediate continuation requested, with per-unit completion records and prompt blocker reporting. Scheduled cadence remains hourly.
 - Current release documentation reconciled with verified R170 checkpoint; historical notes preserved. GitHub readback passed; detailed checkpoint recorded in private project. No runtime implementation, release promotion or actual data backup claimed for this unit.
 - Next: complete native regression and project/browser acceptance, then remaining authorized partial features. Native Master App Memori synchronization not verified for this entry.
+
+## 2026-12-15 — CDS R224/R225 continuation
+- CTX-CDS-20261215-R225-COMFORT-001: incremental shared filter and scene-control readability patch committed; existing approved layout, theme and data behavior preserved. Source fixture assertions added; native/browser visual QA remains pending.
+- CTX-CDS-20261215-R224-F42-CONTRACT-001: local structured review/diff/approval/build-intent contract added and 18 isolated checks executed. Native project integration and runtime evidence pending; parity and release HOLD not lifted.
+- CDS-only scope; APS HOLD; R228 deferred. Private source, technical evidence, rollback and detailed checkpoints remain in the authorized project repository. Next: integrate the brief contract, reconcile remaining parity gaps and run responsive/runtime QA before release. No local runtime backup claimed.
