@@ -566,3 +566,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-15 — CDS R224 A16 workflow integration
 - CTX-CDS-20261215-R224-A16-WORKFLOW-002: source/fact workbench manual review, explicit approval, revision-bound immutable metadata transaction and readback. 16 isolated adapter checks with fixture URL parser passed; two synthetic injected scripts parse. Native IndexedDB/browser/backup portability remain pending; no automatic fact certification or production gate.
 - CDS-only main; APS HOLD, release HOLD, R228 deferred. No production data changes or runtime backup. F42 actual build still pending; next safe build copy and remaining partial integrations.
+
+## 2026-12-15 — CDS R224 F42 build copy and A16 injection fix
+- CTX-CDS-20261215-R224-F42-BUILD-COPY-003: explicit approved brief creates a new project via native project/meta transaction, source revision guard and idempotency receipt, no old media copied. 16 isolated copy checks passed. Native persistence/browser/full compile not verified; SOURCE_PARTIAL.
+- CTX-CDS-20261215-R224-F42-A16-INJECTION-FIX: corrected async anchor incompatibility between A16 and F42; two scripts parsed using combined transforms on actual native function excerpt. Full assembly/native/browser pending.
+- CDS-only main; APS HOLD, release HOLD, R228 deferred. No production data or runtime backup changed. Next A37 root provisioning, A51 asset verification and global UI/QA.
