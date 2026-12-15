@@ -571,3 +571,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - CTX-CDS-20261215-R224-F42-BUILD-COPY-003: explicit approved brief creates a new project via native project/meta transaction, source revision guard and idempotency receipt, no old media copied. 16 isolated copy checks passed. Native persistence/browser/full compile not verified; SOURCE_PARTIAL.
 - CTX-CDS-20261215-R224-F42-A16-INJECTION-FIX: corrected async anchor incompatibility between A16 and F42; two scripts parsed using combined transforms on actual native function excerpt. Full assembly/native/browser pending.
 - CDS-only main; APS HOLD, release HOLD, R228 deferred. No production data or runtime backup changed. Next A37 root provisioning, A51 asset verification and global UI/QA.
+
+## 2026-12-15 — CDS R224 A37 provisioning and A51 file inspection
+- CTX-CDS-20261215-R224-A37-PROVISION-002: opt-in native local CLI for stable-ID folder creation, exclusive manifest and lock, path guard, readback and incomplete-directory resume; 17 isolated adapter checks passed. Native filesystem/Windows test, Sheet/UI mapping remain pending; no production folder created.
+- CTX-CDS-20261215-R224-A51-INSPECT-002: read-only asset/preview checksum audit, path and approval/placeholder guards, 18-group report; 14 isolated adapter checks passed. Actual media, decode/render and license verification pending; no production promotion. Native test registered, not run; container cannot resolve GitHub raw host.
+- CDS-only main, APS HOLD, release HOLD, R228 deferred. Both remain SOURCE_PARTIAL. No production data or runtime backup changes. Next native QA, selected-root and Sheet/UI integration, global polish.
