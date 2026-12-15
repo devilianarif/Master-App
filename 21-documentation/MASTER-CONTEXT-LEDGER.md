@@ -558,3 +558,7 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-15 — CDS R224 A16/A37/A51 source contracts
 - CTX-CDS-20261215-R224-A16-A37-A51-001: guarded human fact review, stable-ID folder planning, and receipt-based visual asset coverage audit. 39 isolated assertions with fixture URL adapter passed; actual native URL parser, UI, filesystem and asset verification pending.
 - 257-ID parity ledger reconciled: 140 source observed, 41 source partial, 1 open gap (A20), 8 provider pending; remaining classifications unchanged. No runtime parity closure. CDS only; APS HOLD; release HOLD; R228 deferred. No production data or backup changes. Next: integrate contracts, native QA and global UI polish.
+
+## 2026-12-15 — CDS R224 A20 review and R225 comfort follow-up
+- CTX-CDS-20261215-R224-A20-STEM-REVIEW-001: upstream model-license research; local imported-stem diagnostic UI and 20 isolated checks passed. No actual separation model inference, checkpoint verification or native/browser PASS. A20 remains OPEN_GAP. Native job logs unavailable (404); failure cause unverified.
+- CTX-CDS-20261215-R225-COMFORT-003: stacked Render placement dividers, Home wrapping, Panel navigation and subtitle controls refined in source; visual UAT pending. CDS-only main, APS HOLD, release HOLD, R228 deferred. No production data or backup writes. Detailed checkpoint and rollback in project repository.
