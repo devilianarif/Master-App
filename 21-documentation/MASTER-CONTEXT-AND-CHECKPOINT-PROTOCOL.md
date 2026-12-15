@@ -86,3 +86,7 @@ Follow [Context, Memory and Conversation-History Architecture](CONTEXT-MEMORY-AN
 
 ## Reusable asset capture
 When a code/design/skill item is demonstrably reusable, record a pointer in the relevant project checkpoint and add a separate catalog entry under the approved Master-App library structure. Keep the source project unchanged. Record provenance, main commit/blob SHA, license/permission, dependencies, compatibility, tests and status. A reusable library entry is not automatically ACC for every destination project. Use the reusable-asset-curation skill and preserve destination ACC/HOLD/LOCK.
+
+
+## Universal pre-release and repeat-failure prevention — LOCK (2026-12-15)
+Read [Release Regression Guard](../16-agent-skills/release-regression-guard/SKILL.md) during every implementation handoff. Record source/build/regression/CI/runtime/UI evidence independently, and for defects record root cause, trigger, exact preventive test, protected baseline and unresolved gates. Known syntax/build/required regression failures block release; source-only evidence is not active-runtime or UI evidence. Keep all historical entries and private data boundaries intact.

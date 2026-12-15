@@ -3,3 +3,7 @@ Read target project instructions and ACC/HOLD before edits. Inventory, classify,
 
 
 For reusable code, CSS, themes, components, prompts or automation, follow the reusable-asset-curation skill and the Master-App Reusable Asset Governance document. Keep source projects unchanged, preserve ACC/HOLD/LOCK, verify license and compatibility, and record exact QA scope.
+
+
+## Mandatory release preflight and Learning & Lock
+ChatGPT, Dot, coding and scheduled agents must read [release-regression-guard](release-regression-guard/SKILL.md) at the start of resumed implementation and before publishing changes. Apply its gates to every feature, UI adjustment, generated output, fix and update. Existing ACC/HOLD/LOCK remains authoritative. Do not report runtime PASS from source inspection or publish a known failing candidate. Record scoped evidence and follow up repeated failure classes with preventive regression tests.

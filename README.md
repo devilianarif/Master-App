@@ -16,3 +16,5 @@ Status: REVIEW. No production release or migration. Existing project decisions r
 - [Workspace and Repository Manager](21-documentation/R26-R27-WORKSPACE.md)
 
 Run the applicable QA commands before adoption. Native, browser and actual integration gates remain open. Keep actual registry and workspace configuration local and ignored by Git.
+
+- [Mandatory Release Regression Guard](16-agent-skills/release-regression-guard/SKILL.md) — universal source, regression, CI, activation and Learning & Lock policy.

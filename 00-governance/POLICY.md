@@ -46,3 +46,7 @@ Applies across all themes, modes, game assets, novel assets, app UI, branding, d
 - Validate the SVG structure and render the PNG where applicable; inspect dimensions, clipping, text legibility, alignment, palette, transparency and output integrity.
 - Keep wireframe/layout previews separate from production-ready assets.
 - Record actual tests only; do not claim visual/runtime QA from source inspection alone.
+
+
+## Universal release regression guard — LOCK (2026-12-15)
+All agents and project workflows must apply [Release Regression Guard](../16-agent-skills/release-regression-guard/SKILL.md) before source edits, feature integration, updater changes and releases. Validate the complete affected candidate, preserve ACC/HOLD/LOCK and last-known-good data, prevent known syntax/build/regression failures from reaching a release, and distinguish source, CI, runtime and UI evidence. This is a mandatory operating rule, not a migration/deployment authorization. Record a regression and Learning & Lock checkpoint for recurring failures; never bypass a safety HOLD.
