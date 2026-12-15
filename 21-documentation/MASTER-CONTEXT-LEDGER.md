@@ -562,3 +562,7 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 ## 2026-12-15 — CDS R224 A20 review and R225 comfort follow-up
 - CTX-CDS-20261215-R224-A20-STEM-REVIEW-001: upstream model-license research; local imported-stem diagnostic UI and 20 isolated checks passed. No actual separation model inference, checkpoint verification or native/browser PASS. A20 remains OPEN_GAP. Native job logs unavailable (404); failure cause unverified.
 - CTX-CDS-20261215-R225-COMFORT-003: stacked Render placement dividers, Home wrapping, Panel navigation and subtitle controls refined in source; visual UAT pending. CDS-only main, APS HOLD, release HOLD, R228 deferred. No production data or backup writes. Detailed checkpoint and rollback in project repository.
+
+## 2026-12-15 — CDS R224 A16 workflow integration
+- CTX-CDS-20261215-R224-A16-WORKFLOW-002: source/fact workbench manual review, explicit approval, revision-bound immutable metadata transaction and readback. 16 isolated adapter checks with fixture URL parser passed; two synthetic injected scripts parse. Native IndexedDB/browser/backup portability remain pending; no automatic fact certification or production gate.
+- CDS-only main; APS HOLD, release HOLD, R228 deferred. No production data changes or runtime backup. F42 actual build still pending; next safe build copy and remaining partial integrations.
