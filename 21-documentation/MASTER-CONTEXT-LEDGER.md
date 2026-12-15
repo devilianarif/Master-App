@@ -545,3 +545,8 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - CTX-CDS-20261215-R225-COMFORT-001: incremental shared filter and scene-control readability patch committed; existing approved layout, theme and data behavior preserved. Source fixture assertions added; native/browser visual QA remains pending.
 - CTX-CDS-20261215-R224-F42-CONTRACT-001: local structured review/diff/approval/build-intent contract added and 18 isolated checks executed. Native project integration and runtime evidence pending; parity and release HOLD not lifted.
 - CDS-only scope; APS HOLD; R228 deferred. Private source, technical evidence, rollback and detailed checkpoints remain in the authorized project repository. Next: integrate the brief contract, reconcile remaining parity gaps and run responsive/runtime QA before release. No local runtime backup claimed.
+
+## 2026-12-15 — CDS R224/R225 follow-up
+- CTX-CDS-20261215-R224-F42-REVIEW-002: shared Script workbench structured review and explicit session approval, stale/tampered receipt guard; 20 isolated checks passed. Export local build intent only; project application and browser/native QA pending.
+- CTX-CDS-20261215-R225-MISSING-MEDIA-002: filter now includes non-text scenes with missing media references regardless of stale status; list/count use same matcher. 19 isolated source-transform fixture checks passed. Native/browser QA remains pending.
+- CDS only, APS HOLD, release HOLD, R228 deferred. Detailed private evidence, commits and rollback remain in project repo. No production data or runtime backup claimed. Next: actual F42 integration, D27 and remaining parity gaps, responsive QA.
