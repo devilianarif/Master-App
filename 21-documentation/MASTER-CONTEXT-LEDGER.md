@@ -592,3 +592,6 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 
 ## 2026-12-15 — CDS R226 atomic backup read
 - CTX-CDS-20261215-R226-BACKUP-ATOMIC-006: Master backup E38 now uses one readonly transaction per database across admitted stores, including projects/meta and jobs/history; missing declared stores included in skipped receipt. 20 isolated mock checks passed (fixture hash, Blob and IndexedDB shims). Not cross-database atomic; native backup/restore unverified. CDS main only, APS HOLD, release HOLD, R228 deferred. No user data or runtime backup writes. Next cache integrity, recovery/readback and native QA.
+
+## 2026-12-15 — CDS R225 hide technical review UI
+- CTX-CDS-20261215-R225-HIDE-ADVANCED-REVIEW-007: user requested hiding F42 JSON brief and A16 source/fact review panels from normal Studio. Default Desktop/Panel compilation omits both UI mounts; engines and stored records remain intact. Explicit advanced build opt-in retained, no new user-facing toggle. 8 visibility checks, 20 F42 and 21 A16 contract checks, 4 generated script syntax checks passed; native browser reload unverified. Learning Lock: parity implementation must not surface technical JSON panels in ordinary production workflow without user approval. CDS main only, APS HOLD, release HOLD, R228 deferred. No production data or runtime backup changes.
