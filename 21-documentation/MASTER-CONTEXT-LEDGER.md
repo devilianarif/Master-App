@@ -550,3 +550,7 @@ See [Master Context and Checkpoint Protocol](MASTER-CONTEXT-AND-CHECKPOINT-PROTO
 - CTX-CDS-20261215-R224-F42-REVIEW-002: shared Script workbench structured review and explicit session approval, stale/tampered receipt guard; 20 isolated checks passed. Export local build intent only; project application and browser/native QA pending.
 - CTX-CDS-20261215-R225-MISSING-MEDIA-002: filter now includes non-text scenes with missing media references regardless of stale status; list/count use same matcher. 19 isolated source-transform fixture checks passed. Native/browser QA remains pending.
 - CDS only, APS HOLD, release HOLD, R228 deferred. Detailed private evidence, commits and rollback remain in project repo. No production data or runtime backup claimed. Next: actual F42 integration, D27 and remaining parity gaps, responsive QA.
+
+## 2026-12-15 — CDS R224 D27 thumbnail opening
+- CTX-CDS-20261215-R224-D27-INTRO-001: optional first-800ms visual opening integrated into existing shared composition source. Existing timeline and audio path preserved, local rights/media guards and cleanup added. 22 isolated fixture assertions and injected code syntax verification passed. Fully compiled browser preview, MP4 and audio parity not verified; status partial, release HOLD.
+- CDS only, APS HOLD, R228 deferred. Private source and technical checkpoint remain in project repo. No user data or runtime backup changes. Next: finish remaining parity gaps, responsive polish and native QA.
